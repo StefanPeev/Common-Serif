@@ -3,7 +3,6 @@
   <anchor x="-37" y="510" name="_top"/>
   <anchor x="82" y="696" name="_t.gr"/>
   <outline>
-    <component base="uni0314" xOffset="-126"/>
     <contour>
       <point x="41" y="696" type="curve" smooth="yes"/>
       <point x="31" y="696"/>
@@ -20,5 +19,52 @@
       <point x="79" y="673"/>
       <point x="73" y="696"/>
     </contour>
+    <contour>
+      <point x="-60" y="696" type="curve" smooth="yes"/>
+      <point x="-107" y="696"/>
+      <point x="-142" y="643"/>
+      <point x="-142" y="597" type="curve" smooth="yes"/>
+      <point x="-142" y="547"/>
+      <point x="-104" y="517"/>
+      <point x="-55" y="510" type="curve"/>
+      <point x="-51" y="514"/>
+      <point x="-48" y="523"/>
+      <point x="-46" y="530" type="curve"/>
+      <point x="-94" y="540"/>
+      <point x="-110" y="566"/>
+      <point x="-110" y="591" type="curve" smooth="yes"/>
+      <point x="-110" y="597"/>
+      <point x="-110" y="612"/>
+      <point x="-101" y="611" type="curve"/>
+      <point x="-97" y="611" type="line"/>
+      <point x="-48" y="607"/>
+      <point x="-18" y="625"/>
+      <point x="-18" y="660" type="curve" smooth="yes"/>
+      <point x="-18" y="675"/>
+      <point x="-31" y="696"/>
+    </contour>
   </outline>
+  <lib>
+  <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
+  <key>public.postscript.hints</key>
+  <dict>
+    <key>formatVersion</key>
+    <string>1</string>
+    <key>id</key>
+    <string>3fad39c5c149d6cde894a4dbb5765195d35c1a8149de427498aa73ede936ff75926648a619aadd475eb43f9e2037d8659074cb8e08a59049d24595c3261b14c9</string>
+    <key>hintSetList</key>
+    <array>
+      <dict>
+        <key>stems</key>
+        <array>
+          <string>hstem 575 82</string>
+          <string>vstem -136 29</string>
+        </array>
+      </dict>
+    </array>
+  </dict>
+  </dict>
+  </lib>
 </glyph>

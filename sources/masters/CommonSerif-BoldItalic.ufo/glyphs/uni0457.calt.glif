@@ -2,8 +2,6 @@
 <glyph name="uni0457.calt" format="2">
   <advance width="342"/>
   <outline>
-    <component base="dotaccent" xOffset="-23" yOffset="-21"/>
-    <component base="dotaccent" xOffset="117" yOffset="-22"/>
     <contour>
       <point x="156" y="249" type="line"/>
       <point x="127" y="114" type="line" smooth="yes"/>
@@ -54,15 +52,45 @@
       <point x="175" y="339"/>
       <point x="171" y="320" type="curve" smooth="yes"/>
     </contour>
+    <contour>
+      <point x="141" y="578" type="curve" smooth="yes"/>
+      <point x="141" y="548"/>
+      <point x="166" y="523"/>
+      <point x="196" y="523" type="curve" smooth="yes"/>
+      <point x="227" y="523"/>
+      <point x="251" y="548"/>
+      <point x="251" y="578" type="curve" smooth="yes"/>
+      <point x="251" y="609"/>
+      <point x="227" y="633"/>
+      <point x="196" y="633" type="curve" smooth="yes"/>
+      <point x="166" y="633"/>
+      <point x="141" y="609"/>
+    </contour>
+    <contour>
+      <point x="281" y="577" type="curve" smooth="yes"/>
+      <point x="281" y="547"/>
+      <point x="306" y="522"/>
+      <point x="336" y="522" type="curve" smooth="yes"/>
+      <point x="367" y="522"/>
+      <point x="391" y="547"/>
+      <point x="391" y="577" type="curve" smooth="yes"/>
+      <point x="391" y="608"/>
+      <point x="367" y="632"/>
+      <point x="336" y="632" type="curve" smooth="yes"/>
+      <point x="306" y="632"/>
+      <point x="281" y="608"/>
+    </contour>
   </outline>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>public.postscript.hints</key>
   <dict>
     <key>formatVersion</key>
     <string>1</string>
     <key>id</key>
-    <string>adca6463d944dc6b210bc7845b0b147b1157b2718fc6f9ca8b554cc7df88270430e82d41f24560e8111d25224bb7a62a59a09c38b3f60cbdc125e2bafcd20ea8</string>
+    <string>7c6eb6278d324c2e869ef19388e8a9f3f9db6f40500d6247dbf048e495171711e7d90ad9d5f4a47b7d76e6f0169e9e9331bf1cbfa661cb31bdbf3970c9033690</string>
     <key>hintSetList</key>
     <array>
       <dict>
@@ -72,8 +100,12 @@
           <string>hstem 11 -21</string>
           <string>hstem 436 -20</string>
           <string>hstem 499 109</string>
+          <string>hstem 508 128</string>
+          <string>hstem 509 128</string>
           <string>vstem 119 103</string>
+          <string>vstem 181 135</string>
           <string>vstem 294 103</string>
+          <string>vstem 321 135</string>
         </array>
       </dict>
     </array>

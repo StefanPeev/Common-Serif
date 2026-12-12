@@ -2,7 +2,6 @@
 <glyph name="uni1FCD" format="2">
   <advance width="309"/>
   <unicode hex="1FCD"/>
-  <anchor x="269" y="500" name="_t.gr_LC"/>
   <outline>
     <contour>
       <point x="228" y="678" type="curve" smooth="yes"/>
@@ -29,7 +28,7 @@
     </contour>
     <contour>
       <point x="302" y="639" type="curve"/>
-      <point x="355" y="504" type="line" smooth="yes"/>
+      <point x="355" y="504" type="line"/>
       <point x="356" y="501"/>
       <point x="358" y="499"/>
       <point x="362" y="499" type="curve" smooth="yes"/>
@@ -51,6 +50,8 @@
   <guideline angle="0" x="0" y="500"/>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>com.fontlab.metricsLeft</key>
   <string>=37</string>
   <key>com.fontlab.metricsRight</key>

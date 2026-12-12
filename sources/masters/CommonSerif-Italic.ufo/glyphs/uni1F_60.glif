@@ -2,7 +2,6 @@
 <glyph name="uni1F60" format="2">
   <advance width="630"/>
   <unicode hex="1F60"/>
-  <anchor x="436" y="500" name="t.gr_LC"/>
   <anchor x="352" y="-60" name="ypogegrammeni"/>
   <outline>
     <component base="omega"/>
@@ -11,6 +10,8 @@
   <lib>
   <dict>
   <key>com.fontlab.autolayer</key>
+  <true/>
+  <key>com.fontlab.caretAnchors</key>
   <true/>
   <key>com.fontlab.recipe</key>
   <string>omega+uni1FBD</string>

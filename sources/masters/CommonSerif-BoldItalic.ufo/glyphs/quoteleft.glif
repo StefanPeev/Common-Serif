@@ -2,7 +2,6 @@
 <glyph name="quoteleft" format="2">
   <advance width="268"/>
   <unicode hex="2018"/>
-  <anchor x="260" y="500" name="_top"/>
   <outline>
     <contour>
       <point x="252" y="500" type="curve" smooth="yes"/>
@@ -33,6 +32,8 @@
   <guideline angle="0" x="0" y="794"/>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>public.postscript.hints</key>
   <dict>
     <key>formatVersion</key>

@@ -3,25 +3,56 @@
   <unicode hex="0308"/>
   <anchor x="-85" y="500" name="_top"/>
   <outline>
-    <component base="dotaccent" xOffset="-205" yOffset="-43"/>
-    <component base="dotaccent" xOffset="-383" yOffset="-43"/>
+    <contour>
+      <point x="-41" y="556" type="curve" smooth="yes"/>
+      <point x="-41" y="526"/>
+      <point x="-16" y="501"/>
+      <point x="14" y="501" type="curve" smooth="yes"/>
+      <point x="45" y="501"/>
+      <point x="69" y="526"/>
+      <point x="69" y="556" type="curve" smooth="yes"/>
+      <point x="69" y="587"/>
+      <point x="45" y="611"/>
+      <point x="14" y="611" type="curve" smooth="yes"/>
+      <point x="-16" y="611"/>
+      <point x="-41" y="587"/>
+    </contour>
+    <contour>
+      <point x="-219" y="556" type="curve" smooth="yes"/>
+      <point x="-219" y="526"/>
+      <point x="-194" y="501"/>
+      <point x="-164" y="501" type="curve" smooth="yes"/>
+      <point x="-133" y="501"/>
+      <point x="-109" y="526"/>
+      <point x="-109" y="556" type="curve" smooth="yes"/>
+      <point x="-109" y="587"/>
+      <point x="-133" y="611"/>
+      <point x="-164" y="611" type="curve" smooth="yes"/>
+      <point x="-194" y="611"/>
+      <point x="-219" y="587"/>
+    </contour>
   </outline>
   <guideline angle="90" x="-81" y="0"/>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>public.postscript.hints</key>
   <dict>
     <key>formatVersion</key>
     <string>1</string>
     <key>id</key>
-    <string>w0</string>
+    <string>5178f238f1872d06d83e4e55b16932ca2abb5bf10e15a59c6fc5a47e46ef2f85f48d1d7c1dc99f07754358c03890a3e307fb737498128b3007e56b43f9695b88</string>
     <key>hintSetList</key>
     <array>
       <dict>
         <key>stems</key>
         <array>
+          <string>hstem 487 128</string>
           <string>hstem 520 109</string>
           <string>vstem -257 110</string>
+          <string>vstem -179 135</string>
+          <string>vstem -1 135</string>
         </array>
       </dict>
     </array>

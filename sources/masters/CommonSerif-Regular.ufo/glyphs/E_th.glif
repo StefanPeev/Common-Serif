@@ -5,6 +5,7 @@
   <anchor x="301" y="740" name="top"/>
   <anchor x="331" y="-60" name="b.minus-60"/>
   <outline>
+    <component base="D"/>
     <contour>
       <point x="200" y="287" type="line"/>
       <point x="200" y="326" type="line"/>
@@ -15,36 +16,6 @@
       <point x="8" y="295"/>
       <point x="11" y="287"/>
       <point x="19" y="287" type="curve" smooth="yes"/>
-    </contour>
-    <contour>
-      <point x="149" y="0" type="line"/>
-      <point x="186" y="0"/>
-      <point x="228" y="-2"/>
-      <point x="331" y="-2" type="curve" smooth="yes"/>
-      <point x="472" y="-2"/>
-      <point x="658" y="62"/>
-      <point x="658" y="308" type="curve" smooth="yes"/>
-      <point x="658" y="494"/>
-      <point x="505" y="647"/>
-      <point x="313" y="647" type="curve" smooth="yes"/>
-      <point x="242" y="647"/>
-      <point x="188" y="645"/>
-      <point x="149" y="645" type="curve"/>
-    </contour>
-    <contour>
-      <point x="191" y="84" type="curve" smooth="yes"/>
-      <point x="191" y="564" type="line" smooth="yes"/>
-      <point x="191" y="599"/>
-      <point x="226" y="613"/>
-      <point x="275" y="613" type="curve" smooth="yes"/>
-      <point x="491" y="613"/>
-      <point x="562" y="438"/>
-      <point x="562" y="284" type="curve" smooth="yes"/>
-      <point x="562" y="82"/>
-      <point x="441" y="32"/>
-      <point x="300" y="32" type="curve" smooth="yes"/>
-      <point x="202" y="32"/>
-      <point x="191" y="52"/>
     </contour>
     <contour>
       <point x="146" y="287" type="line"/>
@@ -60,12 +31,14 @@
   </outline>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>public.postscript.hints</key>
   <dict>
     <key>formatVersion</key>
     <string>1</string>
     <key>id</key>
-    <string>45d0deeefbddb20cf1e3032c6d1f48e11d56c3344cf489b1714825222f8d17bb5f73c57631f81ba9d4987b9622ae08ee4d472053ae05dcd6ad9bb574a732d7cd</string>
+    <string>1cf16a8b0a4db2f5b96c27ec2c51294ff59f8d9a5380b7548e248731d39d4823031b69313129196afbd5fd147223dd28ddef031ada41d360d6f92cf35178f415</string>
     <key>hintSetList</key>
     <array>
       <dict>

@@ -2,18 +2,89 @@
 <glyph name="five.dnom" format="2">
   <advance width="275"/>
   <outline>
-    <component base="five.numr" xOffset="-64" yOffset="-303"/>
+    <contour>
+      <point x="175" y="121" type="curve" smooth="yes"/>
+      <point x="175" y="72"/>
+      <point x="151" y="27"/>
+      <point x="124" y="27" type="curve" smooth="yes"/>
+      <point x="109" y="27"/>
+      <point x="99" y="34"/>
+      <point x="92" y="46" type="curve"/>
+      <point x="85" y="56"/>
+      <point x="74" y="71"/>
+      <point x="59" y="71" type="curve" smooth="yes"/>
+      <point x="36" y="71"/>
+      <point x="24" y="57"/>
+      <point x="24" y="33" type="curve" smooth="yes"/>
+      <point x="24" y="17"/>
+      <point x="44" y="-4"/>
+      <point x="115" y="-4" type="curve" smooth="yes"/>
+      <point x="199" y="-4"/>
+      <point x="268" y="66"/>
+      <point x="268" y="150" type="curve" smooth="yes"/>
+      <point x="268" y="205"/>
+      <point x="237" y="241"/>
+      <point x="182" y="241" type="curve" smooth="yes"/>
+      <point x="166" y="241"/>
+      <point x="144" y="239"/>
+      <point x="127" y="233" type="curve"/>
+      <point x="145" y="290" type="line"/>
+      <point x="163" y="286"/>
+      <point x="182" y="284"/>
+      <point x="200" y="284" type="curve" smooth="yes"/>
+      <point x="213" y="284" type="line" smooth="yes"/>
+      <point x="235" y="284"/>
+      <point x="257" y="286"/>
+      <point x="280" y="290" type="curve"/>
+      <point x="306" y="351" type="line"/>
+      <point x="301" y="356" type="line"/>
+      <point x="274" y="352"/>
+      <point x="250" y="349"/>
+      <point x="223" y="349" type="curve" smooth="yes"/>
+      <point x="209" y="349" type="line" smooth="yes"/>
+      <point x="183" y="349"/>
+      <point x="157" y="351"/>
+      <point x="132" y="355" type="curve"/>
+      <point x="79" y="196" type="line"/>
+      <point x="83" y="192" type="line"/>
+      <point x="96" y="198"/>
+      <point x="106" y="200"/>
+      <point x="119" y="200" type="curve" smooth="yes"/>
+      <point x="157" y="200"/>
+      <point x="175" y="174"/>
+    </contour>
   </outline>
   <guideline angle="90" x="1" y="0"/>
   <guideline angle="0" x="0" y="-4"/>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>com.fontlab.metricsLeft</key>
   <string>=uni2075</string>
   <key>com.fontlab.metricsRight</key>
   <string>=uni2075</string>
   <key>com.fontlab.recipe</key>
   <string>five.numr</string>
+  <key>public.postscript.hints</key>
+  <dict>
+    <key>formatVersion</key>
+    <string>1</string>
+    <key>id</key>
+    <string>73cc6c83a1e7b6b514f92bf11eac889fed7be28da87d767983fa55beef4054a5cfc32193abc0ee9425d8020718bd3087e27338bafd88c54e0fd56058ee37aba5</string>
+    <key>hintSetList</key>
+    <array>
+      <dict>
+        <key>stems</key>
+        <array>
+          <string>hstem -106 31</string>
+          <string>hstem -31 -20</string>
+          <string>hstem 182 65</string>
+          <string>vstem 152 90</string>
+        </array>
+      </dict>
+    </array>
+  </dict>
   </dict>
   </lib>
 </glyph>

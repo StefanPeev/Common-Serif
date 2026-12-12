@@ -3,23 +3,45 @@
   <unicode hex="0301"/>
   <anchor x="-56" y="500" name="_top"/>
   <outline>
-    <component base="acute" xOffset="-283"/>
+    <contour>
+      <point x="-4" y="669" type="curve"/>
+      <point x="-106" y="538" type="line" smooth="yes"/>
+      <point x="-113" y="529"/>
+      <point x="-116" y="520"/>
+      <point x="-117" y="514" type="curve" smooth="yes"/>
+      <point x="-118" y="508"/>
+      <point x="-111" y="500"/>
+      <point x="-103" y="500" type="curve" smooth="yes"/>
+      <point x="-93" y="500"/>
+      <point x="-78" y="504"/>
+      <point x="-63" y="516" type="curve" smooth="yes"/>
+      <point x="72" y="624" type="line"/>
+      <point x="72" y="645" type="line"/>
+      <point x="58" y="659"/>
+      <point x="34" y="671"/>
+      <point x="12" y="671" type="curve" smooth="yes"/>
+      <point x="7" y="671"/>
+      <point x="-1" y="670"/>
+    </contour>
   </outline>
   <guideline angle="78" x="-129" y="11"/>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>public.postscript.hints</key>
   <dict>
     <key>formatVersion</key>
     <string>1</string>
     <key>id</key>
-    <string>w0</string>
+    <string>685df55bc83a1cdacb37ce760394348f72259b2babf76b0a165c2734d0521b2ecb9b234317de4c193390f2d8dd94835fc77873a4b2c342e5cf177ad16d4ff82c</string>
     <key>hintSetList</key>
     <array>
       <dict>
         <key>stems</key>
         <array>
           <string>hstem 505 171</string>
+          <string>vstem -197 189</string>
           <string>vstem -25 189</string>
         </array>
       </dict>

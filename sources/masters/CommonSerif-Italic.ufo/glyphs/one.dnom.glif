@@ -2,12 +2,59 @@
 <glyph name="one.dnom" format="2">
   <advance width="278"/>
   <outline>
-    <component base="one.numr" xOffset="-71" yOffset="-332"/>
+    <contour>
+      <point x="156" y="256" type="curve" smooth="yes"/>
+      <point x="168" y="256"/>
+      <point x="168" y="246"/>
+      <point x="162" y="214" type="curve" smooth="yes"/>
+      <point x="133" y="62" type="line" smooth="yes"/>
+      <point x="128" y="34"/>
+      <point x="92" y="25"/>
+      <point x="59" y="25" type="curve"/>
+      <point x="53" y="19"/>
+      <point x="52" y="6"/>
+      <point x="53" y="-1" type="curve"/>
+      <point x="59" y="-1"/>
+      <point x="107" y="0"/>
+      <point x="145" y="0" type="curve" smooth="yes"/>
+      <point x="175" y="0"/>
+      <point x="220" y="-1"/>
+      <point x="231" y="-1" type="curve"/>
+      <point x="234" y="5"/>
+      <point x="237" y="19"/>
+      <point x="234" y="25" type="curve"/>
+      <point x="211" y="25"/>
+      <point x="183" y="31"/>
+      <point x="183" y="50" type="curve" smooth="yes"/>
+      <point x="183" y="55"/>
+      <point x="185" y="67"/>
+      <point x="186" y="72" type="curve" smooth="yes"/>
+      <point x="218" y="236" type="line" smooth="yes"/>
+      <point x="224" y="265"/>
+      <point x="230" y="290"/>
+      <point x="240" y="319" type="curve"/>
+      <point x="236" y="322"/>
+      <point x="230" y="323"/>
+      <point x="225" y="323" type="curve" smooth="yes"/>
+      <point x="221" y="323"/>
+      <point x="212" y="319"/>
+      <point x="208" y="317" type="curve"/>
+      <point x="166" y="294"/>
+      <point x="138" y="283"/>
+      <point x="92" y="267" type="curve"/>
+      <point x="90" y="258"/>
+      <point x="92" y="247"/>
+      <point x="96" y="240" type="curve"/>
+      <point x="112" y="247"/>
+      <point x="143" y="256"/>
+    </contour>
   </outline>
   <guideline angle="90" x="0" y="0"/>
   <guideline angle="0" x="0" y="-4"/>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>com.fontlab.metricsLeft</key>
   <string>=uni00B9</string>
   <key>com.fontlab.metricsRight</key>
@@ -16,6 +63,24 @@
   <string>one.numr</string>
   <key>public.markColor</key>
   <string>0.6,0.602,1,1</string>
+  <key>public.postscript.hints</key>
+  <dict>
+    <key>formatVersion</key>
+    <string>1</string>
+    <key>id</key>
+    <string>e376e7c874f543378c79266904e6d1306984ea0bd9955c8d56eb61a270fe538579945e1737f0039d8a9b115e1c949890facbcc68950ece0de1612eb172bece32</string>
+    <key>hintSetList</key>
+    <array>
+      <dict>
+        <key>stems</key>
+        <array>
+          <string>hstem -100 26</string>
+          <string>hstem 224 -20</string>
+          <string>vstem 26 188</string>
+        </array>
+      </dict>
+    </array>
+  </dict>
   </dict>
   </lib>
 </glyph>

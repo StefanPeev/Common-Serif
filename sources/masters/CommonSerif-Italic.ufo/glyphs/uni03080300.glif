@@ -2,8 +2,6 @@
 <glyph name="uni03080300" format="2">
   <anchor x="-138" y="500" name="_top"/>
   <outline>
-    <component base="dotaccent" xOffset="-291" yOffset="-30"/>
-    <component base="dotaccent" xOffset="-452" yOffset="-30"/>
     <contour>
       <point x="-178" y="707" type="line"/>
       <point x="-181" y="708"/>
@@ -24,12 +22,61 @@
       <point x="-129" y="620"/>
       <point x="-135" y="631" type="curve" smooth="yes"/>
     </contour>
+    <contour>
+      <point x="-112" y="547" type="curve" smooth="yes"/>
+      <point x="-112" y="521"/>
+      <point x="-91" y="500"/>
+      <point x="-65" y="500" type="curve" smooth="yes"/>
+      <point x="-39" y="500"/>
+      <point x="-18" y="521"/>
+      <point x="-18" y="547" type="curve" smooth="yes"/>
+      <point x="-18" y="573"/>
+      <point x="-39" y="594"/>
+      <point x="-65" y="594" type="curve" smooth="yes"/>
+      <point x="-91" y="594"/>
+      <point x="-112" y="573"/>
+    </contour>
+    <contour>
+      <point x="-273" y="547" type="curve" smooth="yes"/>
+      <point x="-273" y="521"/>
+      <point x="-252" y="500"/>
+      <point x="-226" y="500" type="curve" smooth="yes"/>
+      <point x="-200" y="500"/>
+      <point x="-179" y="521"/>
+      <point x="-179" y="547" type="curve" smooth="yes"/>
+      <point x="-179" y="573"/>
+      <point x="-200" y="594"/>
+      <point x="-226" y="594" type="curve" smooth="yes"/>
+      <point x="-252" y="594"/>
+      <point x="-273" y="573"/>
+    </contour>
   </outline>
   <guideline angle="0" x="0" y="500"/>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>public.markColor</key>
   <string>0.6,1,0.602,1</string>
+  <key>public.postscript.hints</key>
+  <dict>
+    <key>formatVersion</key>
+    <string>1</string>
+    <key>id</key>
+    <string>4517996155bb8d290c81c4c01d4a51b5c3787c81e33a264384bc22e08749d49e68a2568d12b6137472383b206fc6ba0f9192f443d1e6fb6dff57c16f5bb90903</string>
+    <key>hintSetList</key>
+    <array>
+      <dict>
+        <key>stems</key>
+        <array>
+          <string>hstem 562 96</string>
+          <string>hstem 658 -20</string>
+          <string>vstem -203 96</string>
+          <string>vstem -42 96</string>
+        </array>
+      </dict>
+    </array>
+  </dict>
   </dict>
   </lib>
 </glyph>

@@ -2,24 +2,47 @@
 <glyph name="grave.cap" format="2">
   <anchor x="12" y="740" name="_top"/>
   <outline>
-    <component base="uni0300" xOffset="69" yOffset="240"/>
+    <contour>
+      <point x="-60" y="909" type="line"/>
+      <point x="-63" y="910"/>
+      <point x="-71" y="911"/>
+      <point x="-76" y="911" type="curve" smooth="yes"/>
+      <point x="-107" y="911"/>
+      <point x="-130" y="893"/>
+      <point x="-136" y="882" type="curve"/>
+      <point x="-136" y="864" type="line"/>
+      <point x="-1" y="756" type="line" smooth="yes"/>
+      <point x="14" y="744"/>
+      <point x="29" y="740"/>
+      <point x="39" y="740" type="curve" smooth="yes"/>
+      <point x="47" y="740"/>
+      <point x="53" y="747"/>
+      <point x="53" y="754" type="curve" smooth="yes"/>
+      <point x="53" y="760"/>
+      <point x="49" y="769"/>
+      <point x="42" y="778" type="curve" smooth="yes"/>
+    </contour>
   </outline>
   <guideline angle="0" x="0" y="740"/>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>public.postscript.hints</key>
   <dict>
     <key>formatVersion</key>
     <string>1</string>
     <key>id</key>
-    <string>w0</string>
+    <string>9788201bdd3b05ba9c5491ded965b2a5f8b58eaf609c76757cd107fc3935730b77ad6c03e49062a276c7acf2d79b04cfb2a8d387854ecdbe197b6e342ace6501</string>
     <key>hintSetList</key>
     <array>
       <dict>
         <key>stems</key>
         <array>
           <string>hstem 698 132</string>
+          <string>hstem 748 168</string>
           <string>vstem -292 193</string>
+          <string>vstem -156 157</string>
         </array>
       </dict>
     </array>

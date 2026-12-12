@@ -3,24 +3,42 @@
   <unicode hex="0358"/>
   <anchor x="54" y="588" name="_top"/>
   <outline>
-    <component base="dotaccent" xOffset="-111"/>
+    <contour>
+      <point x="68" y="577" type="curve" smooth="yes"/>
+      <point x="68" y="551"/>
+      <point x="89" y="530"/>
+      <point x="115" y="530" type="curve" smooth="yes"/>
+      <point x="141" y="530"/>
+      <point x="162" y="551"/>
+      <point x="162" y="577" type="curve" smooth="yes"/>
+      <point x="162" y="603"/>
+      <point x="141" y="624"/>
+      <point x="115" y="624" type="curve" smooth="yes"/>
+      <point x="89" y="624"/>
+      <point x="68" y="603"/>
+    </contour>
   </outline>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>public.postscript.hints</key>
   <dict>
     <key>formatVersion</key>
     <string>1</string>
     <key>id</key>
-    <string>w0</string>
+    <string>w0m68,577c68,551 89,530 115,530c141,530 162,551 162,577c162,603 141,624 115,624c89,624 68,603 68,577</string>
     <key>hintSetList</key>
     <array>
       <dict>
         <key>stems</key>
         <array>
           <string>hstem 588 104</string>
+          <string>hstem 592 96</string>
+          <string>hstem 688 -20</string>
           <string>hstem 692 -20</string>
           <string>vstem 64 104</string>
+          <string>vstem 138 96</string>
         </array>
       </dict>
     </array>

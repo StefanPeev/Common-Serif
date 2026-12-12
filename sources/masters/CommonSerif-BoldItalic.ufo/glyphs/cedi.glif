@@ -6,14 +6,76 @@
   <anchor x="356" y="0" name="b.cedilla"/>
   <anchor x="489" y="740" name="top"/>
   <outline>
-    <component base="C"/>
-    <component base="slash" xOffset="172" yOffset="-7"/>
+    <contour>
+      <point x="378" y="-10" type="curve" smooth="yes"/>
+      <point x="471" y="-10"/>
+      <point x="566" y="36"/>
+      <point x="649" y="125" type="curve"/>
+      <point x="646" y="134"/>
+      <point x="632" y="146"/>
+      <point x="621" y="146" type="curve"/>
+      <point x="538" y="68"/>
+      <point x="455" y="42"/>
+      <point x="388" y="42" type="curve" smooth="yes"/>
+      <point x="295" y="42"/>
+      <point x="237" y="136"/>
+      <point x="237" y="250" type="curve" smooth="yes"/>
+      <point x="237" y="395"/>
+      <point x="332" y="616"/>
+      <point x="491" y="616" type="curve" smooth="yes"/>
+      <point x="623" y="616"/>
+      <point x="651" y="539"/>
+      <point x="659" y="453" type="curve"/>
+      <point x="670" y="449"/>
+      <point x="690" y="452"/>
+      <point x="702" y="458" type="curve"/>
+      <point x="702" y="511"/>
+      <point x="705" y="557"/>
+      <point x="711" y="613" type="curve"/>
+      <point x="663" y="618"/>
+      <point x="627" y="658"/>
+      <point x="516" y="658" type="curve" smooth="yes"/>
+      <point x="279" y="658"/>
+      <point x="89" y="474"/>
+      <point x="89" y="240" type="curve" smooth="yes"/>
+      <point x="89" y="57"/>
+      <point x="205" y="-10"/>
+    </contour>
+    <contour>
+      <point x="577" y="675" type="line"/>
+      <point x="518" y="675" type="line"/>
+      <point x="197" y="-28" type="line"/>
+      <point x="256" y="-28" type="line"/>
+    </contour>
   </outline>
   <guideline angle="0" x="0" y="776"/>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>com.fontlab.recipe</key>
   <string>C+bar</string>
+  <key>public.postscript.hints</key>
+  <dict>
+    <key>formatVersion</key>
+    <string>1</string>
+    <key>id</key>
+    <string>c61cba0db76be9f4e75b92f976f956fce623b9f34932f6c4dd85cf55e22a68f3af9d00d65dd6b0b2a6586bf971be48a4ac7f1555fd932fa88406e4a66b0853a1</string>
+    <key>hintSetList</key>
+    <array>
+      <dict>
+        <key>stems</key>
+        <array>
+          <string>hstem -28 703</string>
+          <string>hstem -10 52</string>
+          <string>hstem 616 42</string>
+          <string>vstem 89 149</string>
+          <string>vstem 197 380</string>
+          <string>vstem 659 43</string>
+        </array>
+      </dict>
+    </array>
+  </dict>
   </dict>
   </lib>
 </glyph>

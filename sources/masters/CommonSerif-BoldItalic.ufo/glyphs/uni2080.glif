@@ -3,12 +3,49 @@
   <advance width="316"/>
   <unicode hex="2080"/>
   <outline>
-    <component base="uni2070" xOffset="-136" yOffset="-637"/>
+    <contour>
+      <point x="19" y="-61" type="curve" smooth="yes"/>
+      <point x="19" y="-136"/>
+      <point x="52" y="-177"/>
+      <point x="113" y="-177" type="curve" smooth="yes"/>
+      <point x="204" y="-177"/>
+      <point x="289" y="-57"/>
+      <point x="289" y="73" type="curve" smooth="yes"/>
+      <point x="289" y="145"/>
+      <point x="255" y="184"/>
+      <point x="192" y="184" type="curve" smooth="yes"/>
+      <point x="103" y="184"/>
+      <point x="19" y="65"/>
+    </contour>
+    <contour>
+      <point x="96" y="-103" type="curve" smooth="yes"/>
+      <point x="96" y="-70"/>
+      <point x="103" y="-32"/>
+      <point x="106" y="-21" type="curve" smooth="yes"/>
+      <point x="111" y="-1" type="line" smooth="yes"/>
+      <point x="138" y="107"/>
+      <point x="162" y="158"/>
+      <point x="186" y="158" type="curve" smooth="yes"/>
+      <point x="202" y="158"/>
+      <point x="210" y="142"/>
+      <point x="210" y="111" type="curve" smooth="yes"/>
+      <point x="210" y="93"/>
+      <point x="207" y="68"/>
+      <point x="200" y="36" type="curve" smooth="yes"/>
+      <point x="197" y="21" type="line" smooth="yes"/>
+      <point x="172" y="-106"/>
+      <point x="151" y="-151"/>
+      <point x="116" y="-151" type="curve" smooth="yes"/>
+      <point x="101" y="-151"/>
+      <point x="96" y="-129"/>
+    </contour>
   </outline>
   <guideline angle="0" x="0" y="-173"/>
   <guideline angle="0" x="0" y="-177"/>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>com.fontlab.metricsLeft</key>
   <string>=uni2070</string>
   <key>com.fontlab.metricsRight</key>
@@ -18,16 +55,20 @@
     <key>formatVersion</key>
     <string>1</string>
     <key>id</key>
-    <string>w316</string>
+    <string>13203cd1bb982bdeaacb713eefa78a95725e4e8526a035eced8e3d8d34a6fd21767089cc851130b4196da4e267dbe5f9917d57949dc939043a8fd95bc2aa0d0f</string>
     <key>hintSetList</key>
     <array>
       <dict>
         <key>stems</key>
         <array>
+          <string>hstem -279 26</string>
           <string>hstem -171 26</string>
+          <string>hstem 55 26</string>
           <string>hstem 163 26</string>
-          <string>vstem 23 73</string>
-          <string>vstem 218 74</string>
+          <string>vstem -3 73</string>
+          <string>vstem 24 73</string>
+          <string>vstem 192 74</string>
+          <string>vstem 219 74</string>
         </array>
       </dict>
     </array>

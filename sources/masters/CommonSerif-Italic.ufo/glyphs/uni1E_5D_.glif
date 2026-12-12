@@ -3,17 +3,129 @@
   <advance width="357"/>
   <unicode hex="1E5D"/>
   <outline>
-    <component base="uni1E5B"/>
-    <component base="uni0304" xOffset="384"/>
+    <contour>
+      <point x="89" y="17" type="curve" smooth="yes"/>
+      <point x="89" y="-2"/>
+      <point x="105" y="-11"/>
+      <point x="122" y="-11" type="curve" smooth="yes"/>
+      <point x="164" y="-11"/>
+      <point x="165" y="42"/>
+      <point x="173" y="72" type="curve" smooth="yes"/>
+      <point x="202" y="189" type="line"/>
+      <point x="250" y="276"/>
+      <point x="306" y="369"/>
+      <point x="329" y="369" type="curve" smooth="yes"/>
+      <point x="339" y="369"/>
+      <point x="344" y="364"/>
+      <point x="350" y="357" type="curve" smooth="yes"/>
+      <point x="357" y="349"/>
+      <point x="370" y="336"/>
+      <point x="384" y="336" type="curve" smooth="yes"/>
+      <point x="413" y="336"/>
+      <point x="429" y="366"/>
+      <point x="429" y="392" type="curve" smooth="yes"/>
+      <point x="429" y="419"/>
+      <point x="405" y="439"/>
+      <point x="377" y="439" type="curve" smooth="yes"/>
+      <point x="327" y="439"/>
+      <point x="269" y="377"/>
+      <point x="225" y="284" type="curve"/>
+      <point x="221" y="285" type="line"/>
+      <point x="229" y="320" type="line" smooth="yes"/>
+      <point x="238" y="359"/>
+      <point x="247" y="400"/>
+      <point x="247" y="411" type="curve" smooth="yes"/>
+      <point x="247" y="426"/>
+      <point x="238" y="436"/>
+      <point x="225" y="436" type="curve"/>
+      <point x="194" y="429"/>
+      <point x="146" y="424"/>
+      <point x="105" y="423" type="curve"/>
+      <point x="98" y="415"/>
+      <point x="100" y="404"/>
+      <point x="106" y="395" type="curve"/>
+      <point x="146" y="392" type="line" smooth="yes"/>
+      <point x="162" y="391"/>
+      <point x="164" y="379"/>
+      <point x="164" y="366" type="curve" smooth="yes"/>
+      <point x="164" y="352"/>
+      <point x="149" y="282"/>
+      <point x="140" y="242" type="curve" smooth="yes"/>
+      <point x="102" y="72" type="line" smooth="yes"/>
+      <point x="97" y="51"/>
+      <point x="89" y="33"/>
+    </contour>
+    <contour>
+      <point x="71" y="-107" type="curve" smooth="yes"/>
+      <point x="71" y="-133"/>
+      <point x="92" y="-154"/>
+      <point x="118" y="-154" type="curve" smooth="yes"/>
+      <point x="144" y="-154"/>
+      <point x="165" y="-133"/>
+      <point x="165" y="-107" type="curve" smooth="yes"/>
+      <point x="165" y="-81"/>
+      <point x="144" y="-60"/>
+      <point x="118" y="-60" type="curve" smooth="yes"/>
+      <point x="92" y="-60"/>
+      <point x="71" y="-81"/>
+    </contour>
+    <contour>
+      <point x="399" y="500" type="line" smooth="yes"/>
+      <point x="412" y="500"/>
+      <point x="426" y="518"/>
+      <point x="429" y="530" type="curve"/>
+      <point x="430" y="536"/>
+      <point x="427" y="544"/>
+      <point x="417" y="544" type="curve" smooth="yes"/>
+      <point x="172" y="544" type="line" smooth="yes"/>
+      <point x="161" y="544"/>
+      <point x="147" y="527"/>
+      <point x="145" y="515" type="curve"/>
+      <point x="143" y="508"/>
+      <point x="146" y="500"/>
+      <point x="155" y="500" type="curve" smooth="yes"/>
+    </contour>
   </outline>
   <lib>
   <dict>
   <key>com.fontlab.autolayer</key>
   <true/>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>com.fontlab.recipe</key>
   <string>uni1E5B+uni0304</string>
   <key>public.markColor</key>
   <string>0.6,0.997,1,1</string>
+  <key>public.postscript.hints</key>
+  <dict>
+    <key>formatVersion</key>
+    <string>1</string>
+    <key>id</key>
+    <string>5d0eb79266252f447eeda109cdcebf8bb2dc83626dd8f3e656134b04e1736195f2140a310a8e71db1a7c62fd0a85acb85a9c593d027d798b03a15900eaa3e3cd</string>
+    <key>hintSetList</key>
+    <array>
+      <dict>
+        <key>stems</key>
+        <array>
+          <string>hstem -171 108</string>
+          <string>hstem -92 96</string>
+          <string>hstem 4 -20</string>
+          <string>hstem 11 -21</string>
+          <string>hstem 336 103</string>
+          <string>hstem 369 70</string>
+          <string>hstem 394 43</string>
+          <string>hstem 436 -20</string>
+          <string>hstem 538 44</string>
+          <string>vstem 53 108</string>
+          <string>vstem 89 340</string>
+          <string>vstem 101 146</string>
+          <string>vstem 141 96</string>
+          <string>vstem 144 285</string>
+          <string>vstem 164 83</string>
+        </array>
+      </dict>
+    </array>
+  </dict>
   </dict>
   </lib>
 </glyph>

@@ -7,8 +7,8 @@
       <point x="-166" y="640" type="curve" smooth="yes"/>
       <point x="-166" y="635"/>
       <point x="-165" y="629"/>
-      <point x="-160" y="624" type="curve" smooth="yes"/>
-      <point x="-58" y="503" type="line" smooth="yes"/>
+      <point x="-160" y="624" type="curve"/>
+      <point x="-58" y="503" type="line"/>
       <point x="-56" y="501"/>
       <point x="-54" y="500"/>
       <point x="-51" y="500" type="curve" smooth="yes"/>
@@ -17,7 +17,7 @@
       <point x="-37" y="513" type="curve" smooth="yes"/>
       <point x="-37" y="514"/>
       <point x="-37" y="516"/>
-      <point x="-38" y="519" type="curve" smooth="yes"/>
+      <point x="-38" y="519" type="curve"/>
       <point x="-101" y="662" type="line" smooth="yes"/>
       <point x="-105" y="671"/>
       <point x="-113" y="676"/>
@@ -50,6 +50,8 @@
   </outline>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>public.postscript.hints</key>
   <dict>
     <key>formatVersion</key>

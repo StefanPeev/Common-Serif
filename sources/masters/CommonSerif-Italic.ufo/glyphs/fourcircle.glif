@@ -3,7 +3,6 @@
   <advance width="739"/>
   <unicode hex="2463"/>
   <outline>
-    <component base="four" xScale="0.6" yScale="0.6" xOffset="231" yOffset="139"/>
     <contour>
       <point x="431" y="-15" type="curve" smooth="yes"/>
       <point x="614" y="-15"/>
@@ -32,15 +31,106 @@
       <point x="139" y="478"/>
       <point x="270" y="609"/>
     </contour>
+    <contour>
+      <point x="512.4" y="266.8" type="curve" smooth="yes"/>
+      <point x="465.6" y="266.8" type="line"/>
+      <point x="500.4" y="445" type="line" smooth="yes"/>
+      <point x="506.4" y="476.8"/>
+      <point x="510.6" y="499"/>
+      <point x="512.4" y="505" type="curve"/>
+      <point x="495.6" y="505" type="line" smooth="yes"/>
+      <point x="489" y="505"/>
+      <point x="477.6" y="497.8"/>
+      <point x="475.2" y="494.8" type="curve"/>
+      <point x="406.2" y="392.8"/>
+      <point x="352.2" y="338.2"/>
+      <point x="283.2" y="271" type="curve" smooth="yes"/>
+      <point x="280.8" y="268.6"/>
+      <point x="279" y="266.8"/>
+      <point x="276.6" y="264.4" type="curve"/>
+      <point x="274.8" y="256"/>
+      <point x="279" y="247.6"/>
+      <point x="286.8" y="243.4" type="curve"/>
+      <point x="289.2" y="242.2"/>
+      <point x="292.2" y="241.6"/>
+      <point x="295.8" y="241.6" type="curve" smooth="yes"/>
+      <point x="421.2" y="241.6" type="line"/>
+      <point x="412.2" y="194.8" type="line"/>
+      <point x="410.4" y="185.2" type="line" smooth="yes"/>
+      <point x="406.8" y="166"/>
+      <point x="391.8" y="158.2"/>
+      <point x="373.8" y="156.4" type="curve" smooth="yes"/>
+      <point x="368.4" y="155.8"/>
+      <point x="363.6" y="155.8"/>
+      <point x="358.2" y="155.2" type="curve"/>
+      <point x="355.8" y="152.8"/>
+      <point x="354.6" y="142.6"/>
+      <point x="357" y="137.8" type="curve"/>
+      <point x="372.6" y="138.4"/>
+      <point x="389.4" y="139"/>
+      <point x="409.8" y="139" type="curve" smooth="yes"/>
+      <point x="412.8" y="139"/>
+      <point x="416.4" y="139"/>
+      <point x="420" y="139" type="curve" smooth="yes"/>
+      <point x="443.4" y="139"/>
+      <point x="463.8" y="138.4"/>
+      <point x="481.8" y="137.8" type="curve"/>
+      <point x="483.6" y="140.2"/>
+      <point x="485.4" y="152.2"/>
+      <point x="483.6" y="155.2" type="curve"/>
+      <point x="478.8" y="155.8"/>
+      <point x="473.4" y="155.8"/>
+      <point x="468.6" y="156.4" type="curve"/>
+      <point x="453.6" y="157.6"/>
+      <point x="446.4" y="165.4"/>
+      <point x="450" y="185.2" type="curve" smooth="yes"/>
+      <point x="451.8" y="194.8"/>
+      <point x="453.6" y="203.8"/>
+      <point x="455.4" y="213.4" type="curve" smooth="yes"/>
+      <point x="460.8" y="241.6" type="line"/>
+      <point x="499.8" y="241.6" type="line" smooth="yes"/>
+      <point x="508.2" y="241.6"/>
+      <point x="520.2" y="252.4"/>
+      <point x="520.2" y="260.8" type="curve" smooth="yes"/>
+      <point x="520.2" y="265"/>
+      <point x="517.2" y="266.8"/>
+    </contour>
+    <contour>
+      <point x="460.2" y="441.4" type="curve"/>
+      <point x="426" y="266.8" type="line"/>
+      <point x="304.2" y="266.8" type="line"/>
+      <point x="358.8" y="321.4"/>
+      <point x="408.6" y="368.8"/>
+    </contour>
   </outline>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>com.fontlab.metricsLeft</key>
   <string>=O</string>
   <key>com.fontlab.metricsRight</key>
   <string>=O</string>
   <key>public.markColor</key>
   <string>0.6,0.602,1,1</string>
+  <key>public.postscript.hints</key>
+  <dict>
+    <key>formatVersion</key>
+    <string>1</string>
+    <key>id</key>
+    <string>45cd1d4a29e2cf41530bf6c92d8c89f85e990cad97450aab2c000f05c1206510ff2ca7e0b6dda9ef59f05dd94bc303263fdb83dd5587577fd6760927f6455413</string>
+    <key>hintSetList</key>
+    <array>
+      <dict>
+        <key>stems</key>
+        <array>
+          <string>hstem 137.8 18.</string>
+          <string>hstem 241.6 25.2</string>
+          <string>vstem 276 244.2</string>
+        </array>
+      </dict>
+    </array>
+  </dict>
   </dict>
   </lib>
 </glyph>

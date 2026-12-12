@@ -43,7 +43,7 @@
       <point x="315" y="610" type="line" smooth="yes"/>
       <point x="308" y="610"/>
       <point x="303" y="604"/>
-      <point x="299" y="599" type="curve" smooth="yes"/>
+      <point x="299" y="599" type="curve"/>
       <point x="293" y="592" type="line" smooth="yes"/>
       <point x="231" y="516"/>
       <point x="125" y="364"/>
@@ -62,6 +62,8 @@
   </outline>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>public.postscript.hints</key>
   <dict>
     <key>formatVersion</key>

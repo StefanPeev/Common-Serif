@@ -3,7 +3,6 @@
   <advance width="874"/>
   <unicode hex="2461"/>
   <outline>
-    <component base="two" xScale="0.6" yScale="0.6" xOffset="305" yOffset="151"/>
     <contour>
       <point x="498" y="-82" type="curve" smooth="yes"/>
       <point x="716" y="-82"/>
@@ -32,13 +31,114 @@
       <point x="155" y="505"/>
       <point x="308" y="662"/>
     </contour>
+    <contour>
+      <point x="459.2" y="500.8" type="curve" smooth="yes"/>
+      <point x="422" y="482.8"/>
+      <point x="389" y="458.2"/>
+      <point x="389" y="424" type="curve" smooth="yes"/>
+      <point x="389" y="410.8"/>
+      <point x="398" y="397"/>
+      <point x="416" y="397" type="curve" smooth="yes"/>
+      <point x="432.2" y="397"/>
+      <point x="450.8" y="404.8"/>
+      <point x="454.4" y="423.4" type="curve" smooth="yes"/>
+      <point x="455.6" y="430.6"/>
+      <point x="454.4" y="436.6"/>
+      <point x="453.2" y="442" type="curve"/>
+      <point x="452.6" y="445.6"/>
+      <point x="452" y="448.6"/>
+      <point x="452" y="451.6" type="curve" smooth="yes"/>
+      <point x="452" y="455.2"/>
+      <point x="452.6" y="458.2"/>
+      <point x="454.4" y="461.8" type="curve" smooth="yes"/>
+      <point x="461" y="474.4"/>
+      <point x="474.2" y="481"/>
+      <point x="497" y="481" type="curve" smooth="yes"/>
+      <point x="500" y="481"/>
+      <point x="503.6" y="481"/>
+      <point x="506.6" y="480.4" type="curve" smooth="yes"/>
+      <point x="528.2" y="476.2"/>
+      <point x="545" y="458.2"/>
+      <point x="545" y="430.6" type="curve" smooth="yes"/>
+      <point x="545" y="388.6"/>
+      <point x="531.2" y="359.8"/>
+      <point x="497" y="324.4" type="curve" smooth="yes"/>
+      <point x="494.6" y="322"/>
+      <point x="492.2" y="319.6"/>
+      <point x="489.8" y="317.2" type="curve" smooth="yes"/>
+      <point x="447.8" y="273.4" type="line"/>
+      <point x="447.8" y="273.4" type="line"/>
+      <point x="396.8" y="220.6"/>
+      <point x="368" y="193"/>
+      <point x="350" y="176.2" type="curve"/>
+      <point x="345.8" y="172.6" type="line"/>
+      <point x="342.2" y="166.6"/>
+      <point x="341" y="155.8"/>
+      <point x="343.4" y="151" type="curve"/>
+      <point x="360.8" y="151"/>
+      <point x="378.8" y="151"/>
+      <point x="396.2" y="151" type="curve" smooth="yes"/>
+      <point x="501.8" y="151" type="line" smooth="yes"/>
+      <point x="519.2" y="151"/>
+      <point x="537.2" y="151"/>
+      <point x="554.6" y="151" type="curve"/>
+      <point x="566" y="173.8"/>
+      <point x="581.6" y="215.2"/>
+      <point x="593" y="249.4" type="curve"/>
+      <point x="586.4" y="253"/>
+      <point x="582.2" y="255.4"/>
+      <point x="569" y="255.4" type="curve"/>
+      <point x="548" y="214.6"/>
+      <point x="542" y="210.4"/>
+      <point x="516.8" y="210.4" type="curve" smooth="yes"/>
+      <point x="432.2" y="210.4" type="line"/>
+      <point x="444.2" y="224.2"/>
+      <point x="454.4" y="235.6"/>
+      <point x="476" y="255.4" type="curve" smooth="yes"/>
+      <point x="508.4" y="284.8" type="line" smooth="yes"/>
+      <point x="521" y="296.2"/>
+      <point x="533" y="307"/>
+      <point x="543.2" y="316.6" type="curve" smooth="yes"/>
+      <point x="599.6" y="367"/>
+      <point x="623.6" y="392.2"/>
+      <point x="623.6" y="440.2" type="curve" smooth="yes"/>
+      <point x="623.6" y="443.8"/>
+      <point x="623.6" y="447.4"/>
+      <point x="623" y="450.4" type="curve"/>
+      <point x="616.4" y="491.2"/>
+      <point x="572" y="517"/>
+      <point x="527" y="517" type="curve" smooth="yes"/>
+      <point x="498.2" y="517"/>
+      <point x="479.6" y="510.4"/>
+    </contour>
   </outline>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>com.fontlab.metricsLeft</key>
   <string>=O</string>
   <key>com.fontlab.metricsRight</key>
   <string>=O</string>
+  <key>public.postscript.hints</key>
+  <dict>
+    <key>formatVersion</key>
+    <string>1</string>
+    <key>id</key>
+    <string>f581aae5ae53d5d782f80d2923b77ebfd39bff586a99181d773d54408d1752a6acc60b01f667071b1896561e57dd7066bdca5d31c3466b8ed1ee7a37044030d6</string>
+    <key>hintSetList</key>
+    <array>
+      <dict>
+        <key>stems</key>
+        <array>
+          <string>hstem 151 59.4</string>
+          <string>hstem 481. 36.</string>
+          <string>vstem 389 65.4</string>
+          <string>vstem 545 78.6</string>
+        </array>
+      </dict>
+    </array>
+  </dict>
   </dict>
   </lib>
 </glyph>

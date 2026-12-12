@@ -3,25 +3,57 @@
   <unicode hex="0324"/>
   <anchor x="-251" y="-60" name="_b.minus-60"/>
   <outline>
-    <component base="dotaccent" xOffset="-397" yOffset="-684"/>
-    <component base="dotaccent" xOffset="-558" yOffset="-684"/>
+    <contour>
+      <point x="-218" y="-107" type="curve" smooth="yes"/>
+      <point x="-218" y="-133"/>
+      <point x="-197" y="-154"/>
+      <point x="-171" y="-154" type="curve" smooth="yes"/>
+      <point x="-145" y="-154"/>
+      <point x="-124" y="-133"/>
+      <point x="-124" y="-107" type="curve" smooth="yes"/>
+      <point x="-124" y="-81"/>
+      <point x="-145" y="-60"/>
+      <point x="-171" y="-60" type="curve" smooth="yes"/>
+      <point x="-197" y="-60"/>
+      <point x="-218" y="-81"/>
+    </contour>
+    <contour>
+      <point x="-379" y="-107" type="curve" smooth="yes"/>
+      <point x="-379" y="-133"/>
+      <point x="-358" y="-154"/>
+      <point x="-332" y="-154" type="curve" smooth="yes"/>
+      <point x="-306" y="-154"/>
+      <point x="-285" y="-133"/>
+      <point x="-285" y="-107" type="curve" smooth="yes"/>
+      <point x="-285" y="-81"/>
+      <point x="-306" y="-60"/>
+      <point x="-332" y="-60" type="curve" smooth="yes"/>
+      <point x="-358" y="-60"/>
+      <point x="-379" y="-81"/>
+    </contour>
   </outline>
   <guideline angle="0" x="0" y="-60"/>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>public.postscript.hints</key>
   <dict>
     <key>formatVersion</key>
     <string>1</string>
     <key>id</key>
-    <string>w0</string>
+    <string>7765732a0bb775aec71a5e614d263d56dadc2965aea2ee748ce815a6c1844af2a85bfb6d5d3be448cec8245a3e4883eb949da8daa0f2e8741591a970b92ddc01</string>
     <key>hintSetList</key>
     <array>
       <dict>
         <key>stems</key>
         <array>
           <string>hstem -171 108</string>
+          <string>hstem -92 96</string>
+          <string>hstem 4 -20</string>
           <string>vstem -393 108</string>
+          <string>vstem -309 96</string>
+          <string>vstem -148 96</string>
         </array>
       </dict>
     </array>

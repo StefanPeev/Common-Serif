@@ -4,7 +4,6 @@
   <unicode hex="006C"/>
   <anchor x="143" y="740" name="top"/>
   <anchor x="156" y="-60" name="b.minus-60"/>
-  <anchor x="273" y="652" name="apostrophe"/>
   <outline>
     <contour>
       <point x="19" y="-2" type="curve"/>
@@ -73,6 +72,8 @@
   </outline>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>com.fontlab.metricsLeft</key>
   <string>=dotlessi-6</string>
   <key>public.postscript.hints</key>

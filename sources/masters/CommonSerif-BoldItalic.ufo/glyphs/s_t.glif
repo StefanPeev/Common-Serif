@@ -2,7 +2,6 @@
 <glyph name="s_t" format="2">
   <advance width="779"/>
   <outline>
-    <component base="s"/>
     <contour>
       <point x="344" y="426" type="line"/>
       <point x="287" y="457"/>
@@ -68,17 +67,65 @@
       <point x="240" y="448"/>
       <point x="261" y="423" type="curve"/>
     </contour>
+    <contour>
+      <point x="65" y="82" type="curve" smooth="yes"/>
+      <point x="65" y="29"/>
+      <point x="132" y="-10"/>
+      <point x="221" y="-10" type="curve" smooth="yes"/>
+      <point x="327" y="-10"/>
+      <point x="405" y="46"/>
+      <point x="405" y="122" type="curve" smooth="yes"/>
+      <point x="405" y="173"/>
+      <point x="371" y="218"/>
+      <point x="292" y="262" type="curve" smooth="yes"/>
+      <point x="260" y="280" type="line" smooth="yes"/>
+      <point x="232" y="296"/>
+      <point x="214" y="323"/>
+      <point x="214" y="347" type="curve" smooth="yes"/>
+      <point x="214" y="375"/>
+      <point x="239" y="397"/>
+      <point x="270" y="397" type="curve" smooth="yes"/>
+      <point x="341" y="397"/>
+      <point x="313" y="298"/>
+      <point x="374" y="298" type="curve" smooth="yes"/>
+      <point x="403" y="298"/>
+      <point x="426" y="322"/>
+      <point x="426" y="351" type="curve" smooth="yes"/>
+      <point x="426" y="398"/>
+      <point x="365" y="439"/>
+      <point x="297" y="439" type="curve" smooth="yes"/>
+      <point x="190" y="439"/>
+      <point x="122" y="389"/>
+      <point x="122" y="311" type="curve" smooth="yes"/>
+      <point x="122" y="275"/>
+      <point x="155" y="230"/>
+      <point x="208" y="197" type="curve" smooth="yes"/>
+      <point x="234" y="181" type="line" smooth="yes"/>
+      <point x="279" y="153"/>
+      <point x="300" y="124"/>
+      <point x="300" y="81" type="curve" smooth="yes"/>
+      <point x="300" y="55"/>
+      <point x="272" y="32"/>
+      <point x="239" y="32" type="curve" smooth="yes"/>
+      <point x="160" y="32"/>
+      <point x="173" y="138"/>
+      <point x="113" y="138" type="curve" smooth="yes"/>
+      <point x="87" y="138"/>
+      <point x="65" y="113"/>
+    </contour>
   </outline>
   <guideline angle="75.0686" x="724" y="429"/>
   <guideline angle="75.4258" x="724" y="429"/>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>public.postscript.hints</key>
   <dict>
     <key>formatVersion</key>
     <string>1</string>
     <key>id</key>
-    <string>c779992e5277ba40d7b7b1e44312fe87aefe2bbef595c6788ba8989146fd3671059430db8a2911735477ba90bc7d4d63922d49b3ce789a791c6d34997a531e22</string>
+    <string>99d89dbf7983062a9b1613f9d784ccd8eb602c388852f829bf2fb5fa553090618d3c8983dbfac43d3ad96ca15aa9986de91222cc810e4c1d1db5587cd0147aa5</string>
     <key>hintSetList</key>
     <array>
       <dict>
@@ -87,6 +134,7 @@
           <string>hstem -10 42</string>
           <string>hstem 382 47</string>
           <string>hstem 397 39</string>
+          <string>hstem 397 42</string>
           <string>hstem 436 -20</string>
           <string>hstem 670 28</string>
           <string>vstem 122 94</string>

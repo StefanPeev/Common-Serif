@@ -3,7 +3,6 @@
   <advance width="632"/>
   <unicode hex="2159"/>
   <outline>
-    <component base="uni2076" xOffset="253" yOffset="-464"/>
     <contour>
       <point x="212" y="581" type="curve" smooth="yes"/>
       <point x="223" y="581"/>
@@ -53,11 +52,47 @@
       <point x="190" y="-10" type="line"/>
       <point x="657" y="657" type="line"/>
     </contour>
+    <contour>
+      <point x="391" y="85" type="curve" smooth="yes"/>
+      <point x="391" y="22.5625"/>
+      <point x="430" y="-1"/>
+      <point x="492" y="-1" type="curve" smooth="yes"/>
+      <point x="565" y="-1"/>
+      <point x="632" y="60"/>
+      <point x="632" y="134" type="curve" smooth="yes"/>
+      <point x="632" y="187"/>
+      <point x="603" y="211"/>
+      <point x="539" y="211" type="curve" smooth="yes"/>
+      <point x="520.354" y="211"/>
+      <point x="498.161" y="205.679"/>
+      <point x="481.87" y="195.036" type="curve"/>
+      <point x="460.062" y="151.999" type="line"/>
+      <point x="491.831" y="176.698"/>
+      <point x="500.73" y="182"/>
+      <point x="522" y="182" type="curve" smooth="yes"/>
+      <point x="546" y="182"/>
+      <point x="553" y="159"/>
+      <point x="553" y="137" type="curve" smooth="yes"/>
+      <point x="553" y="109"/>
+      <point x="538" y="28"/>
+      <point x="499" y="28" type="curve" smooth="yes"/>
+      <point x="479" y="28"/>
+      <point x="466" y="41"/>
+      <point x="466" y="80" type="curve" smooth="yes"/>
+      <point x="466" y="199.118"/>
+      <point x="542.977" y="311.259"/>
+      <point x="663" y="335" type="curve"/>
+      <point x="668" y="356" type="line"/>
+      <point x="518" y="343"/>
+      <point x="391" y="240"/>
+    </contour>
   </outline>
   <guideline angle="0" x="0" y="657"/>
   <guideline angle="0" x="0" y="-4"/>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>com.fontlab.metricsLeft</key>
   <string>=uni00B9</string>
   <key>com.fontlab.metricsRight</key>
@@ -67,20 +102,25 @@
     <key>formatVersion</key>
     <string>1</string>
     <key>id</key>
-    <string>94c5ccf865b539bcac349fd1a9d719f97783dba5307ad5fbed36c695dfa9889a85c5e8e42e4ad0b57414fd13a533f7bd94825bef2da37020ce3026883fade876</string>
+    <string>56840e04a1069afd703fde034089544de36dd90e67f31b76743c4baaffcc8d821593e8bd759f7b774916a9a65268c594617ec0de28199767c6bde5ce128c2ace</string>
     <key>hintSetList</key>
     <array>
       <dict>
         <key>stems</key>
         <array>
           <string>hstem -140 32</string>
+          <string>hstem -106 32</string>
           <string>hstem 46 29</string>
+          <string>hstem 80 29</string>
           <string>hstem 220 -21</string>
+          <string>hstem 254 -21</string>
           <string>hstem 315 30</string>
           <string>hstem 601 -20</string>
           <string>hstem 610 -20</string>
           <string>vstem 355 76</string>
+          <string>vstem 369 76</string>
           <string>vstem 517 80</string>
+          <string>vstem 531 80</string>
         </array>
       </dict>
     </array>

@@ -2,23 +2,46 @@
 <glyph name="acute.cap" format="2">
   <anchor x="2" y="740" name="_top"/>
   <outline>
-    <component base="acute" xOffset="-212" yOffset="240"/>
+    <contour>
+      <point x="67" y="909" type="curve"/>
+      <point x="-35" y="778" type="line" smooth="yes"/>
+      <point x="-42" y="769"/>
+      <point x="-45" y="760"/>
+      <point x="-46" y="754" type="curve" smooth="yes"/>
+      <point x="-47" y="748"/>
+      <point x="-40" y="740"/>
+      <point x="-32" y="740" type="curve" smooth="yes"/>
+      <point x="-22" y="740"/>
+      <point x="-7" y="744"/>
+      <point x="8" y="756" type="curve" smooth="yes"/>
+      <point x="143" y="864" type="line"/>
+      <point x="143" y="885" type="line"/>
+      <point x="129" y="899"/>
+      <point x="105" y="911"/>
+      <point x="83" y="911" type="curve" smooth="yes"/>
+      <point x="78" y="911"/>
+      <point x="70" y="910"/>
+    </contour>
   </outline>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>public.postscript.hints</key>
   <dict>
     <key>formatVersion</key>
     <string>1</string>
     <key>id</key>
-    <string>w0</string>
+    <string>a27ddac9d4bbdc5915d33573074dc031f15f25d7a5d833ebf08e5a0e1ab2e008df6b87cb311c12f578a066f7f28c81d4da3461ff9749313cbfec34f042493dbf</string>
     <key>hintSetList</key>
     <array>
       <dict>
         <key>stems</key>
         <array>
           <string>hstem 701 132</string>
+          <string>hstem 745 171</string>
           <string>vstem -301 211</string>
+          <string>vstem -126 189</string>
         </array>
       </dict>
     </array>

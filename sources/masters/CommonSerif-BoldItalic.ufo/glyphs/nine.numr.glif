@@ -2,7 +2,44 @@
 <glyph name="nine.numr" format="2">
   <advance width="311"/>
   <outline>
-    <component base="uni2079" xOffset="-35" yOffset="-161"/>
+    <contour>
+      <point x="103" y="299" type="line"/>
+      <point x="204" y="307"/>
+      <point x="391" y="438"/>
+      <point x="391" y="555" type="curve" smooth="yes"/>
+      <point x="391" y="621"/>
+      <point x="342" y="659"/>
+      <point x="279" y="659" type="curve" smooth="yes"/>
+      <point x="208" y="659"/>
+      <point x="139" y="596"/>
+      <point x="139" y="524" type="curve" smooth="yes"/>
+      <point x="139" y="493"/>
+      <point x="152" y="444"/>
+      <point x="232" y="444" type="curve" smooth="yes"/>
+      <point x="246" y="444"/>
+      <point x="262" y="448"/>
+      <point x="276" y="453" type="curve"/>
+      <point x="250" y="399"/>
+      <point x="199" y="337"/>
+      <point x="108" y="320" type="curve"/>
+    </contour>
+    <contour>
+      <point x="249" y="473" type="curve" smooth="yes"/>
+      <point x="224" y="473"/>
+      <point x="218" y="495"/>
+      <point x="218" y="517" type="curve" smooth="yes"/>
+      <point x="218" y="550"/>
+      <point x="233" y="627"/>
+      <point x="272" y="627" type="curve" smooth="yes"/>
+      <point x="291" y="627"/>
+      <point x="305" y="613"/>
+      <point x="305" y="575" type="curve" smooth="yes"/>
+      <point x="305" y="543"/>
+      <point x="301" y="517"/>
+      <point x="291" y="488" type="curve"/>
+      <point x="275" y="476"/>
+      <point x="265" y="473"/>
+    </contour>
   </outline>
   <guideline angle="0" x="0" y="657"/>
   <guideline angle="0" x="0" y="657"/>
@@ -10,12 +47,34 @@
   <guideline angle="0" x="0" y="299"/>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>com.fontlab.metricsLeft</key>
   <string>=uni2079</string>
   <key>com.fontlab.metricsRight</key>
   <string>=uni2079</string>
   <key>com.fontlab.recipe</key>
   <string>uni2079</string>
+  <key>public.postscript.hints</key>
+  <dict>
+    <key>formatVersion</key>
+    <string>1</string>
+    <key>id</key>
+    <string>4af8d255728c3846cd290e44960e86b5e8582bc46c2a50ef9902b5a5673ca3a5f9a9dbf2540772f3820361659f02bb4ff0bc240355a31ebf204c2a711d181ef7</string>
+    <key>hintSetList</key>
+    <array>
+      <dict>
+        <key>stems</key>
+        <array>
+          <string>hstem 218 -21</string>
+          <string>hstem 342 29</string>
+          <string>hstem 525 32</string>
+          <string>vstem 119 77</string>
+          <string>vstem 282 76</string>
+        </array>
+      </dict>
+    </array>
+  </dict>
   </dict>
   </lib>
 </glyph>

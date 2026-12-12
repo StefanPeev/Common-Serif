@@ -2,7 +2,6 @@
 <glyph name="uni1F11" format="2">
   <advance width="369"/>
   <unicode hex="1F11"/>
-  <anchor x="306" y="510" name="t.gr_LC"/>
   <outline>
     <component base="epsilon"/>
     <component base="uni1FFE" xOffset="93.0631"/>
@@ -10,6 +9,8 @@
   <lib>
   <dict>
   <key>com.fontlab.autolayer</key>
+  <true/>
+  <key>com.fontlab.caretAnchors</key>
   <true/>
   <key>com.fontlab.recipe</key>
   <string>epsilon+uni1FFE</string>

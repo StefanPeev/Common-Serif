@@ -2,18 +2,91 @@
 <glyph name="four.dnom" format="2">
   <advance width="314"/>
   <outline>
-    <component base="four.numr" xOffset="-64" yOffset="-303"/>
+    <contour>
+      <point x="250" y="85" type="curve"/>
+      <point x="255" y="106" type="line"/>
+      <point x="308" y="106" type="line"/>
+      <point x="320" y="148" type="line"/>
+      <point x="264" y="148" type="line"/>
+      <point x="305" y="344" type="line" smooth="yes"/>
+      <point x="307" y="353"/>
+      <point x="301" y="354"/>
+      <point x="296" y="354" type="curve" smooth="yes"/>
+      <point x="284" y="354"/>
+      <point x="273" y="354"/>
+      <point x="261" y="354" type="curve" smooth="yes"/>
+      <point x="249" y="354" type="line"/>
+      <point x="240" y="344"/>
+      <point x="229" y="332"/>
+      <point x="218" y="320" type="curve" smooth="yes"/>
+      <point x="167" y="265"/>
+      <point x="96" y="190"/>
+      <point x="47" y="136" type="curve"/>
+      <point x="42" y="130"/>
+      <point x="36" y="124"/>
+      <point x="31" y="118" type="curve"/>
+      <point x="34" y="114"/>
+      <point x="36" y="110"/>
+      <point x="39" y="106" type="curve"/>
+      <point x="177" y="106" type="line"/>
+      <point x="172" y="85" type="line"/>
+      <point x="161" y="34"/>
+      <point x="132" y="31"/>
+      <point x="94" y="29" type="curve"/>
+      <point x="87" y="21"/>
+      <point x="85" y="5"/>
+      <point x="87" y="-1" type="curve"/>
+      <point x="116" y="0"/>
+      <point x="144" y="0"/>
+      <point x="178" y="0" type="curve" smooth="yes"/>
+      <point x="192" y="0" type="line" smooth="yes"/>
+      <point x="225" y="0"/>
+      <point x="255" y="0"/>
+      <point x="279" y="-1" type="curve"/>
+      <point x="284" y="6"/>
+      <point x="287" y="21"/>
+      <point x="285" y="29" type="curve"/>
+      <point x="254" y="31"/>
+      <point x="239" y="34"/>
+    </contour>
+    <contour>
+      <point x="212" y="275" type="curve"/>
+      <point x="186" y="148" type="line"/>
+      <point x="96" y="148" type="line"/>
+      <point x="135" y="190"/>
+      <point x="173" y="233"/>
+    </contour>
   </outline>
   <guideline angle="90" x="0" y="0"/>
   <guideline angle="0" x="0" y="-4"/>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>com.fontlab.metricsLeft</key>
   <string>=uni2074</string>
   <key>com.fontlab.metricsRight</key>
   <string>=uni2074</string>
   <key>com.fontlab.recipe</key>
   <string>four.numr</string>
+  <key>public.postscript.hints</key>
+  <dict>
+    <key>formatVersion</key>
+    <string>1</string>
+    <key>id</key>
+    <string>a2c7c9e53ce7ddee737cf0410613f73d8e60ec8ba3e02d8445ae439caf5ae7edd3ae7b1a7ac5275bd4defc697b781a9235de0262ac9d9845ea53399e0d745592</string>
+    <key>hintSetList</key>
+    <array>
+      <dict>
+        <key>stems</key>
+        <array>
+          <string>hstem -101 30</string>
+          <string>hstem 6 42</string>
+          <string>vstem 154 72</string>
+        </array>
+      </dict>
+    </array>
+  </dict>
   </dict>
   </lib>
 </glyph>

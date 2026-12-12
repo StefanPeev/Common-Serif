@@ -2,7 +2,6 @@
 <glyph name="uni1F30" format="2">
   <advance width="342"/>
   <unicode hex="1F30"/>
-  <anchor x="267" y="500" name="t.gr_LC"/>
   <outline>
     <component base="iota"/>
     <component base="uni1FBD" xOffset="91.9781"/>
@@ -10,6 +9,8 @@
   <lib>
   <dict>
   <key>com.fontlab.autolayer</key>
+  <true/>
+  <key>com.fontlab.caretAnchors</key>
   <true/>
   <key>com.fontlab.recipe</key>
   <string>iota+uni1FBD</string>

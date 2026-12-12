@@ -11,7 +11,7 @@
       <point x="222" y="204" type="curve"/>
       <point x="231" y="198"/>
       <point x="238" y="191"/>
-      <point x="247" y="180" type="curve" smooth="yes"/>
+      <point x="247" y="180" type="curve"/>
       <point x="327" y="73" type="line" smooth="yes"/>
       <point x="343" y="52"/>
       <point x="358" y="30"/>
@@ -121,6 +121,8 @@
   </outline>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>com.fontlab.metricsLeft</key>
   <string>=dotlessi</string>
   <key>com.fontlab.metricsRight</key>

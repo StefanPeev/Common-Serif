@@ -1,16 +1,117 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <glyph name="uni2156" format="2">
-  <advance width="551"/>
+  <advance width="552"/>
   <unicode hex="2156"/>
   <outline>
-    <component base="uni00B2" xOffset="-28" yOffset="-131"/>
-    <component base="fraction" xOffset="260"/>
-    <component base="uni2075" xOffset="189" yOffset="-464"/>
+    <contour>
+      <point x="129" y="576" type="curve" smooth="yes"/>
+      <point x="129" y="565"/>
+      <point x="140" y="556"/>
+      <point x="152" y="556" type="curve" smooth="yes"/>
+      <point x="173" y="556"/>
+      <point x="184" y="573"/>
+      <point x="184" y="592" type="curve" smooth="yes"/>
+      <point x="184" y="625"/>
+      <point x="223" y="633"/>
+      <point x="243" y="633" type="curve" smooth="yes"/>
+      <point x="270" y="633"/>
+      <point x="286" y="615"/>
+      <point x="286" y="588" type="curve" smooth="yes"/>
+      <point x="286" y="546"/>
+      <point x="261" y="508"/>
+      <point x="228" y="484" type="curve" smooth="yes"/>
+      <point x="195" y="460" type="line" smooth="yes"/>
+      <point x="127" y="410"/>
+      <point x="90" y="373"/>
+      <point x="80" y="333" type="curve"/>
+      <point x="286" y="333" type="line"/>
+      <point x="295" y="362"/>
+      <point x="308" y="397"/>
+      <point x="322" y="427" type="curve"/>
+      <point x="316" y="431"/>
+      <point x="308" y="432"/>
+      <point x="299" y="432" type="curve"/>
+      <point x="285" y="406"/>
+      <point x="257" y="365"/>
+      <point x="229" y="365" type="curve" smooth="yes"/>
+      <point x="148" y="365" type="line"/>
+      <point x="157" y="398"/>
+      <point x="199" y="436"/>
+      <point x="231" y="455" type="curve" smooth="yes"/>
+      <point x="241" y="461" type="line" smooth="yes"/>
+      <point x="289" y="489"/>
+      <point x="345" y="530"/>
+      <point x="345" y="592" type="curve" smooth="yes"/>
+      <point x="345" y="638"/>
+      <point x="301" y="657"/>
+      <point x="261" y="657" type="curve" smooth="yes"/>
+      <point x="218" y="657"/>
+      <point x="129" y="633"/>
+    </contour>
+    <contour>
+      <point x="563" y="657" type="line"/>
+      <point x="97" y="-10" type="line"/>
+      <point x="138" y="-10" type="line"/>
+      <point x="605" y="657" type="line"/>
+    </contour>
+    <contour>
+      <point x="485" y="134" type="curve" smooth="yes"/>
+      <point x="485" y="84"/>
+      <point x="459" y="23"/>
+      <point x="401" y="23" type="curve" smooth="yes"/>
+      <point x="379" y="23"/>
+      <point x="370" y="30"/>
+      <point x="363" y="39" type="curve" smooth="yes"/>
+      <point x="357" y="47"/>
+      <point x="350" y="54"/>
+      <point x="337" y="54" type="curve" smooth="yes"/>
+      <point x="327" y="54"/>
+      <point x="310" y="45"/>
+      <point x="310" y="30" type="curve" smooth="yes"/>
+      <point x="310" y="8"/>
+      <point x="363" y="-4"/>
+      <point x="396" y="-4" type="curve" smooth="yes"/>
+      <point x="472" y="-4"/>
+      <point x="542" y="59"/>
+      <point x="542" y="135" type="curve" smooth="yes"/>
+      <point x="542" y="190"/>
+      <point x="501" y="215"/>
+      <point x="449" y="215" type="curve" smooth="yes"/>
+      <point x="435" y="215"/>
+      <point x="408" y="210"/>
+      <point x="398" y="204" type="curve"/>
+      <point x="429" y="289" type="line"/>
+      <point x="448" y="286"/>
+      <point x="468" y="285"/>
+      <point x="487" y="285" type="curve" smooth="yes"/>
+      <point x="500" y="285" type="line" smooth="yes"/>
+      <point x="521" y="285"/>
+      <point x="543" y="286"/>
+      <point x="564" y="289" type="curve"/>
+      <point x="579" y="324" type="line"/>
+      <point x="577" y="326" type="line"/>
+      <point x="551" y="322"/>
+      <point x="525" y="320"/>
+      <point x="500" y="320" type="curve" smooth="yes"/>
+      <point x="489" y="320" type="line" smooth="yes"/>
+      <point x="464" y="320"/>
+      <point x="439" y="321"/>
+      <point x="415" y="324" type="curve"/>
+      <point x="359" y="177" type="line"/>
+      <point x="365" y="174" type="line"/>
+      <point x="381" y="181"/>
+      <point x="403" y="188"/>
+      <point x="425" y="188" type="curve" smooth="yes"/>
+      <point x="474" y="188"/>
+      <point x="485" y="161"/>
+    </contour>
   </outline>
   <guideline angle="0" x="0" y="657"/>
   <guideline angle="0" x="0" y="-4"/>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>com.fontlab.metricsLeft</key>
   <string>=uni00B2</string>
   <key>com.fontlab.metricsRight</key>
@@ -20,19 +121,30 @@
     <key>formatVersion</key>
     <string>1</string>
     <key>id</key>
-    <string>w551</string>
+    <string>235550cf79ce8a4d3d3d512d6ba1efb6852a70f5934e0b910ed72e70914005ba7372ccddb57dac4f406e72b45830699b3f8381b634dc09600c01cfc2808072fe</string>
     <key>hintSetList</key>
     <array>
       <dict>
         <key>stems</key>
         <array>
+          <string>hstem -105 27</string>
           <string>hstem -85 27</string>
+          <string>hstem -54 655</string>
+          <string>hstem 87 27</string>
           <string>hstem 107 27</string>
+          <string>hstem 184 35</string>
           <string>hstem 204 35</string>
+          <string>hstem 233 32</string>
           <string>hstem 316 32</string>
+          <string>hstem 332 -20</string>
+          <string>hstem 533 24</string>
           <string>hstem 616 24</string>
+          <string>vstem 26 500</string>
           <string>vstem 75 55</string>
+          <string>vstem 108 55</string>
           <string>vstem 232 59</string>
+          <string>vstem 265 59</string>
+          <string>vstem 464 57</string>
           <string>vstem 466 57</string>
         </array>
       </dict>

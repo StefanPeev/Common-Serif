@@ -2,12 +2,67 @@
 <glyph name="eight.dnom" format="2">
   <advance width="295"/>
   <outline>
-    <component base="eight.numr" xOffset="-70" yOffset="-332"/>
+    <contour>
+      <point x="203" y="299" type="curve" smooth="yes"/>
+      <point x="225" y="299"/>
+      <point x="244" y="288"/>
+      <point x="244" y="267" type="curve" smooth="yes"/>
+      <point x="244" y="242"/>
+      <point x="210" y="190"/>
+      <point x="184" y="189" type="curve"/>
+      <point x="184" y="167" type="line"/>
+      <point x="280" y="210"/>
+      <point x="291" y="239"/>
+      <point x="291" y="269" type="curve" smooth="yes"/>
+      <point x="291" y="303"/>
+      <point x="254" y="325"/>
+      <point x="213" y="325" type="curve" smooth="yes"/>
+      <point x="161" y="325"/>
+      <point x="94" y="296"/>
+      <point x="94" y="235" type="curve" smooth="yes"/>
+      <point x="94" y="209"/>
+      <point x="114" y="189"/>
+      <point x="135" y="177" type="curve" smooth="yes"/>
+      <point x="191" y="146" type="line" smooth="yes"/>
+      <point x="215" y="133"/>
+      <point x="221" y="117"/>
+      <point x="221" y="101" type="curve" smooth="yes"/>
+      <point x="221" y="46"/>
+      <point x="188" y="22"/>
+      <point x="143" y="22" type="curve" smooth="yes"/>
+      <point x="122" y="22"/>
+      <point x="90" y="31"/>
+      <point x="90" y="64" type="curve" smooth="yes"/>
+      <point x="90" y="95"/>
+      <point x="141" y="158"/>
+      <point x="171" y="162" type="curve"/>
+      <point x="160" y="177" type="line"/>
+      <point x="110" y="155"/>
+      <point x="40" y="117"/>
+      <point x="40" y="60" type="curve" smooth="yes"/>
+      <point x="40" y="9"/>
+      <point x="96" y="-4"/>
+      <point x="136" y="-4" type="curve" smooth="yes"/>
+      <point x="231" y="-4"/>
+      <point x="279" y="55"/>
+      <point x="279" y="101" type="curve" smooth="yes"/>
+      <point x="279" y="135"/>
+      <point x="266" y="149"/>
+      <point x="237" y="165" type="curve" smooth="yes"/>
+      <point x="173" y="201" type="line" smooth="yes"/>
+      <point x="150" y="214"/>
+      <point x="145" y="232"/>
+      <point x="145" y="245" type="curve" smooth="yes"/>
+      <point x="145" y="285"/>
+      <point x="172" y="299"/>
+    </contour>
   </outline>
   <guideline angle="90" x="0" y="0"/>
   <guideline angle="0" x="0" y="-4"/>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>com.fontlab.metricsLeft</key>
   <string>=uni2078</string>
   <key>com.fontlab.metricsRight</key>
@@ -16,6 +71,27 @@
   <string>eight.numr</string>
   <key>public.markColor</key>
   <string>0.6,0.602,1,1</string>
+  <key>public.postscript.hints</key>
+  <dict>
+    <key>formatVersion</key>
+    <string>1</string>
+    <key>id</key>
+    <string>645522fab74c0d80865d4d70b823741c880d6106ae355950332dbe502852c9e3e0aef5dac3e3915b219d5c2b1e9063fc7749251cff6fdd8b159d0976ff741dd4</string>
+    <key>hintSetList</key>
+    <array>
+      <dict>
+        <key>stems</key>
+        <array>
+          <string>hstem -105 26</string>
+          <string>hstem 198 26</string>
+          <string>vstem 19 50</string>
+          <string>vstem 73 51</string>
+          <string>vstem 200 58</string>
+          <string>vstem 223 47</string>
+        </array>
+      </dict>
+    </array>
+  </dict>
   </dict>
   </lib>
 </glyph>

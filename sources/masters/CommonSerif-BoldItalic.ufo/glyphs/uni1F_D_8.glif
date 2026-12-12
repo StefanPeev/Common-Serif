@@ -6,12 +6,81 @@
   <anchor x="150" y="-60" name="b.minus-60"/>
   <anchor x="128" y="724" name="t.gr"/>
   <outline>
-    <component base="Iota"/>
-    <component base="breve.cap" xOffset="478.895"/>
+    <contour>
+      <point x="161" y="0" type="line"/>
+      <point x="199" y="0"/>
+      <point x="269" y="-1"/>
+      <point x="307" y="-2" type="curve"/>
+      <point x="318" y="4"/>
+      <point x="321" y="26"/>
+      <point x="313" y="32" type="curve"/>
+      <point x="247" y="37"/>
+      <point x="238" y="52"/>
+      <point x="251" y="122" type="curve" smooth="yes"/>
+      <point x="329" y="523" type="line" smooth="yes"/>
+      <point x="342" y="589"/>
+      <point x="355" y="607"/>
+      <point x="426" y="613" type="curve"/>
+      <point x="437" y="619"/>
+      <point x="441" y="641"/>
+      <point x="433" y="647" type="curve"/>
+      <point x="399" y="646"/>
+      <point x="342" y="645"/>
+      <point x="303" y="645" type="curve" smooth="yes"/>
+      <point x="277" y="645" type="line"/>
+    </contour>
+    <contour>
+      <point x="228" y="0" type="line"/>
+      <point x="331" y="536" type="line"/>
+      <point x="277" y="645" type="line"/>
+      <point x="217" y="645"/>
+      <point x="170" y="646"/>
+      <point x="135" y="647" type="curve"/>
+      <point x="130" y="642"/>
+      <point x="127" y="624"/>
+      <point x="129" y="613" type="curve"/>
+      <point x="182" y="609"/>
+      <point x="199" y="598"/>
+      <point x="199" y="566" type="curve" smooth="yes"/>
+      <point x="199" y="555"/>
+      <point x="197" y="540"/>
+      <point x="194" y="522" type="curve" smooth="yes"/>
+      <point x="117" y="122" type="line" smooth="yes"/>
+      <point x="104" y="55"/>
+      <point x="86" y="40"/>
+      <point x="16" y="32" type="curve"/>
+      <point x="10" y="26"/>
+      <point x="4" y="5"/>
+      <point x="9" y="-2" type="curve"/>
+      <point x="46" y="-1"/>
+      <point x="115" y="0"/>
+      <point x="145" y="0" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="467.895" y="865" type="curve"/>
+      <point x="440.895" y="868" type="line"/>
+      <point x="428.895" y="829"/>
+      <point x="373.895" y="814"/>
+      <point x="324.895" y="814" type="curve" smooth="yes"/>
+      <point x="271.895" y="814"/>
+      <point x="227.895" y="829"/>
+      <point x="224.895" y="868" type="curve"/>
+      <point x="196.895" y="865" type="line"/>
+      <point x="196.895" y="859"/>
+      <point x="196.895" y="853"/>
+      <point x="196.895" y="848" type="curve"/>
+      <point x="199.895" y="786"/>
+      <point x="247.895" y="740"/>
+      <point x="314.895" y="740" type="curve" smooth="yes"/>
+      <point x="380.895" y="740"/>
+      <point x="451.895" y="794"/>
+    </contour>
   </outline>
   <lib>
   <dict>
   <key>com.fontlab.autolayer</key>
+  <true/>
+  <key>com.fontlab.caretAnchors</key>
   <true/>
   <key>com.fontlab.metricsLeft</key>
   <string>=I</string>
@@ -19,6 +88,26 @@
   <string>=I</string>
   <key>com.fontlab.recipe</key>
   <string>Iota+~breve.case</string>
+  <key>public.postscript.hints</key>
+  <dict>
+    <key>formatVersion</key>
+    <string>1</string>
+    <key>id</key>
+    <string>290526c1da3943055976cd8650d078bec49649337fb8041fcad16b5a26feb777f4a1b08c560a3a468b0d6fa8c186dd3d66139c000877f7719a94f1a62264a63b</string>
+    <key>hintSetList</key>
+    <array>
+      <dict>
+        <key>stems</key>
+        <array>
+          <string>hstem -2 34</string>
+          <string>hstem 613 34</string>
+          <string>hstem 705 74</string>
+          <string>vstem 9 428</string>
+          <string>vstem 190.9 28</string>
+        </array>
+      </dict>
+    </array>
+  </dict>
   </dict>
   </lib>
 </glyph>

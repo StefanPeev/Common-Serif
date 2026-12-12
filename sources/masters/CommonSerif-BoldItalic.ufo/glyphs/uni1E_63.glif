@@ -5,15 +5,100 @@
   <anchor x="300" y="500" name="top"/>
   <anchor x="230" y="10" name="b.cedilla"/>
   <outline>
-    <component base="s"/>
-    <component base="uni0323" xOffset="430"/>
+    <contour>
+      <point x="65" y="82" type="curve" smooth="yes"/>
+      <point x="65" y="29"/>
+      <point x="132" y="-10"/>
+      <point x="221" y="-10" type="curve" smooth="yes"/>
+      <point x="327" y="-10"/>
+      <point x="405" y="46"/>
+      <point x="405" y="122" type="curve" smooth="yes"/>
+      <point x="405" y="173"/>
+      <point x="371" y="218"/>
+      <point x="292" y="262" type="curve" smooth="yes"/>
+      <point x="260" y="280" type="line" smooth="yes"/>
+      <point x="232" y="296"/>
+      <point x="214" y="323"/>
+      <point x="214" y="347" type="curve" smooth="yes"/>
+      <point x="214" y="375"/>
+      <point x="239" y="397"/>
+      <point x="270" y="397" type="curve" smooth="yes"/>
+      <point x="341" y="397"/>
+      <point x="313" y="298"/>
+      <point x="374" y="298" type="curve" smooth="yes"/>
+      <point x="403" y="298"/>
+      <point x="426" y="322"/>
+      <point x="426" y="351" type="curve" smooth="yes"/>
+      <point x="426" y="398"/>
+      <point x="365" y="439"/>
+      <point x="297" y="439" type="curve" smooth="yes"/>
+      <point x="190" y="439"/>
+      <point x="122" y="389"/>
+      <point x="122" y="311" type="curve" smooth="yes"/>
+      <point x="122" y="275"/>
+      <point x="155" y="230"/>
+      <point x="208" y="197" type="curve" smooth="yes"/>
+      <point x="234" y="181" type="line" smooth="yes"/>
+      <point x="279" y="153"/>
+      <point x="300" y="124"/>
+      <point x="300" y="81" type="curve" smooth="yes"/>
+      <point x="300" y="55"/>
+      <point x="272" y="32"/>
+      <point x="239" y="32" type="curve" smooth="yes"/>
+      <point x="160" y="32"/>
+      <point x="173" y="138"/>
+      <point x="113" y="138" type="curve" smooth="yes"/>
+      <point x="87" y="138"/>
+      <point x="65" y="113"/>
+    </contour>
+    <contour>
+      <point x="159" y="-115" type="curve" smooth="yes"/>
+      <point x="159" y="-145"/>
+      <point x="184" y="-170"/>
+      <point x="214" y="-170" type="curve" smooth="yes"/>
+      <point x="245" y="-170"/>
+      <point x="269" y="-145"/>
+      <point x="269" y="-115" type="curve" smooth="yes"/>
+      <point x="269" y="-84"/>
+      <point x="245" y="-60"/>
+      <point x="214" y="-60" type="curve" smooth="yes"/>
+      <point x="184" y="-60"/>
+      <point x="159" y="-84"/>
+    </contour>
   </outline>
   <lib>
   <dict>
   <key>com.fontlab.autolayer</key>
   <true/>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>com.fontlab.recipe</key>
   <string>s+uni0323</string>
+  <key>public.markColor</key>
+  <string>0.6,0.997,1,1</string>
+  <key>public.postscript.hints</key>
+  <dict>
+    <key>formatVersion</key>
+    <string>1</string>
+    <key>id</key>
+    <string>0039a1867f5cbe925f36fec63fe4549794666a0bc19db62c3675f0cddf274f9d3e9087dcf978c307b0a586612c21567b9b44414d455281639e344736b1a6a24b</string>
+    <key>hintSetList</key>
+    <array>
+      <dict>
+        <key>stems</key>
+        <array>
+          <string>hstem -194 108</string>
+          <string>hstem -184 128</string>
+          <string>hstem -10 42</string>
+          <string>hstem 397 42</string>
+          <string>vstem 122 94</string>
+          <string>vstem 159 109</string>
+          <string>vstem 199 135</string>
+          <string>vstem 300 105</string>
+        </array>
+      </dict>
+    </array>
+  </dict>
   </dict>
   </lib>
 </glyph>

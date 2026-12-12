@@ -2,7 +2,51 @@
 <glyph name="two.numr" format="2">
   <advance width="311"/>
   <outline>
-    <component base="uni00B2" xOffset="-34" yOffset="-161"/>
+    <contour>
+      <point x="142" y="543" type="curve" smooth="yes"/>
+      <point x="142" y="530"/>
+      <point x="150" y="522"/>
+      <point x="168" y="522" type="curve" smooth="yes"/>
+      <point x="188" y="522"/>
+      <point x="217" y="539"/>
+      <point x="217" y="562" type="curve" smooth="yes"/>
+      <point x="217" y="595"/>
+      <point x="225" y="618"/>
+      <point x="266" y="618" type="curve" smooth="yes"/>
+      <point x="289" y="618"/>
+      <point x="293" y="597"/>
+      <point x="293" y="579" type="curve" smooth="yes"/>
+      <point x="293" y="536"/>
+      <point x="272" y="499"/>
+      <point x="238" y="472" type="curve" smooth="yes"/>
+      <point x="208" y="448" type="line" smooth="yes"/>
+      <point x="131" y="386"/>
+      <point x="103" y="353"/>
+      <point x="90" y="303" type="curve"/>
+      <point x="313" y="303" type="line"/>
+      <point x="323" y="335"/>
+      <point x="344" y="379"/>
+      <point x="364" y="416" type="curve"/>
+      <point x="361" y="420"/>
+      <point x="350" y="422"/>
+      <point x="339" y="422" type="curve"/>
+      <point x="323" y="392"/>
+      <point x="293" y="360"/>
+      <point x="264" y="360" type="curve" smooth="yes"/>
+      <point x="187" y="360" type="line"/>
+      <point x="192" y="377"/>
+      <point x="210" y="394"/>
+      <point x="256" y="431" type="curve" smooth="yes"/>
+      <point x="270" y="442" type="line" smooth="yes"/>
+      <point x="357" y="510"/>
+      <point x="378" y="534"/>
+      <point x="378" y="582" type="curve" smooth="yes"/>
+      <point x="378" y="623"/>
+      <point x="344" y="647"/>
+      <point x="286" y="647" type="curve" smooth="yes"/>
+      <point x="230" y="647"/>
+      <point x="142" y="608"/>
+    </contour>
   </outline>
   <guideline angle="0" x="0" y="657"/>
   <guideline angle="0" x="0" y="657"/>
@@ -10,12 +54,32 @@
   <guideline angle="0" x="0" y="299"/>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>com.fontlab.metricsLeft</key>
   <string>=uni00B2</string>
   <key>com.fontlab.metricsRight</key>
   <string>=uni00B2</string>
   <key>com.fontlab.recipe</key>
   <string>uni00B2</string>
+  <key>public.postscript.hints</key>
+  <dict>
+    <key>formatVersion</key>
+    <string>1</string>
+    <key>id</key>
+    <string>e3c0a16e6b68a088674ebb6d23b9e7e36b83487ada6026f93478cfde9690dfc4fc8f69968a30a29d2d5c7bf40f34c954014151323802c0e3200f86b431772b20</string>
+    <key>hintSetList</key>
+    <array>
+      <dict>
+        <key>stems</key>
+        <array>
+          <string>hstem 203 57</string>
+          <string>hstem 518 30</string>
+          <string>vstem 272 85</string>
+        </array>
+      </dict>
+    </array>
+  </dict>
   </dict>
   </lib>
 </glyph>

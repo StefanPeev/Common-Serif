@@ -4,7 +4,6 @@
   <unicode hex="004C"/>
   <anchor x="183" y="740" name="top"/>
   <anchor x="353" y="-60" name="b.minus-60"/>
-  <anchor x="389" y="652" name="apostrophe"/>
   <outline>
     <contour>
       <point x="113" y="122" type="line" smooth="yes" name=".sk2"/>
@@ -57,6 +56,8 @@
   </outline>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>com.fontlab.metricsLeft</key>
   <string>=H</string>
   <key>public.postscript.hints</key>

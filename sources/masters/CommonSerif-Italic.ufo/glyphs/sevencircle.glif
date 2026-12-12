@@ -3,7 +3,6 @@
   <advance width="739"/>
   <unicode hex="2466"/>
   <outline>
-    <component base="seven" xScale="0.6" yScale="0.6" xOffset="241" yOffset="140"/>
     <contour>
       <point x="431" y="-15" type="curve" smooth="yes"/>
       <point x="614" y="-15"/>
@@ -32,15 +31,70 @@
       <point x="139" y="478"/>
       <point x="270" y="609"/>
     </contour>
+    <contour>
+      <point x="404.2" y="466.4" type="curve" smooth="yes"/>
+      <point x="514" y="466.4" type="line"/>
+      <point x="446.8" y="348.2"/>
+      <point x="378.4" y="228.8"/>
+      <point x="321.4" y="136.4" type="curve"/>
+      <point x="325" y="132.2" type="line"/>
+      <point x="364.6" y="134" type="line"/>
+      <point x="416.8" y="236"/>
+      <point x="467.2" y="336.2"/>
+      <point x="562.6" y="500" type="curve"/>
+      <point x="555.4" y="507.2" type="line"/>
+      <point x="545.2" y="504.2"/>
+      <point x="532.6" y="500.6"/>
+      <point x="511" y="500.6" type="curve" smooth="yes"/>
+      <point x="386.2" y="500.6" type="line" smooth="yes"/>
+      <point x="370" y="500.6"/>
+      <point x="368.2" y="503.6"/>
+      <point x="367" y="506.6" type="curve"/>
+      <point x="366.4" y="507.8"/>
+      <point x="364" y="508.4"/>
+      <point x="361.6" y="508.4" type="curve" smooth="yes"/>
+      <point x="359.2" y="508.4"/>
+      <point x="356.2" y="507.8"/>
+      <point x="356.2" y="506.6" type="curve"/>
+      <point x="349.6" y="479"/>
+      <point x="341.8" y="455.6"/>
+      <point x="331" y="425.6" type="curve"/>
+      <point x="336.4" y="423.8"/>
+      <point x="341.2" y="423.2"/>
+      <point x="347.2" y="423.8" type="curve"/>
+      <point x="363.4" y="458.6"/>
+      <point x="373" y="466.4"/>
+    </contour>
   </outline>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>com.fontlab.metricsLeft</key>
   <string>=O</string>
   <key>com.fontlab.metricsRight</key>
   <string>=O</string>
   <key>public.markColor</key>
   <string>0.6,0.602,1,1</string>
+  <key>public.postscript.hints</key>
+  <dict>
+    <key>formatVersion</key>
+    <string>1</string>
+    <key>id</key>
+    <string>40bb062757cc656869a9790a7d11540e4ce457ebf8cc02976ef0403cc29ec7cac78e1ac5a46cba2526ff8ed1d2bdd8c43911e05bd49f82c7bcdf79b7ec386e9a</string>
+    <key>hintSetList</key>
+    <array>
+      <dict>
+        <key>stems</key>
+        <array>
+          <string>hstem 155 -21</string>
+          <string>hstem 157.4 -21</string>
+          <string>hstem 466.4 34.2</string>
+          <string>vstem 321.4 241.2</string>
+        </array>
+      </dict>
+    </array>
+  </dict>
   </dict>
   </lib>
 </glyph>

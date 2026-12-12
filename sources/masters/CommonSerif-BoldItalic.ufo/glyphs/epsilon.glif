@@ -2,7 +2,6 @@
 <glyph name="epsilon" format="2">
   <advance width="402"/>
   <unicode hex="03B5"/>
-  <anchor x="325" y="510" name="t.gr_LC"/>
   <outline>
     <contour>
       <point x="184" y="98" type="curve" smooth="yes"/>
@@ -63,6 +62,8 @@
   </outline>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>public.postscript.hints</key>
   <dict>
     <key>formatVersion</key>

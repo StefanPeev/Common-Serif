@@ -3,7 +3,6 @@
   <advance width="578"/>
   <unicode hex="0139"/>
   <anchor x="353" y="-60" name="b.minus-60"/>
-  <anchor x="389" y="652" name="apostrophe"/>
   <outline>
     <component base="L"/>
     <component base="acute.cap" xOffset="431"/>
@@ -12,8 +11,12 @@
   <dict>
   <key>com.fontlab.autolayer</key>
   <true/>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>com.fontlab.recipe</key>
   <string>L+acute.cap</string>
+  <key>public.markColor</key>
+  <string>0.6,0.997,1,1</string>
   </dict>
   </lib>
 </glyph>

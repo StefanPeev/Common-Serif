@@ -3,25 +3,43 @@
   <unicode hex="0307"/>
   <anchor x="-40" y="500" name="_top"/>
   <outline>
-    <component base="dotaccent" xOffset="-266" yOffset="-30"/>
+    <contour>
+      <point x="-87" y="547" type="curve" smooth="yes"/>
+      <point x="-87" y="521"/>
+      <point x="-66" y="500"/>
+      <point x="-40" y="500" type="curve" smooth="yes"/>
+      <point x="-14" y="500"/>
+      <point x="7" y="521"/>
+      <point x="7" y="547" type="curve" smooth="yes"/>
+      <point x="7" y="573"/>
+      <point x="-14" y="594"/>
+      <point x="-40" y="594" type="curve" smooth="yes"/>
+      <point x="-66" y="594"/>
+      <point x="-87" y="573"/>
+    </contour>
   </outline>
   <guideline angle="90" x="-40" y="0"/>
   <guideline angle="0" x="0" y="604"/>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>public.postscript.hints</key>
   <dict>
     <key>formatVersion</key>
     <string>1</string>
     <key>id</key>
-    <string>w0</string>
+    <string>w0m-87,547c-87,521 -66,500 -40,500c-14,500 7,521 7,547c7,573 -14,594 -40,594c-66,594 -87,573 -87,547</string>
     <key>hintSetList</key>
     <array>
       <dict>
         <key>stems</key>
         <array>
           <string>hstem 556 96</string>
+          <string>hstem 562 96</string>
+          <string>hstem 658 -20</string>
           <string>vstem -103 96</string>
+          <string>vstem -17 96</string>
         </array>
       </dict>
     </array>

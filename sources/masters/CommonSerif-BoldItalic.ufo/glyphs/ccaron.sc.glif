@@ -2,15 +2,93 @@
 <glyph name="ccaron.sc" format="2">
   <advance width="502"/>
   <outline>
-    <component base="c.sc"/>
-    <component base="uni030C" xOffset="472" yOffset="30"/>
+    <contour>
+      <point x="392" y="474" type="curve" smooth="yes"/>
+      <point x="211" y="474"/>
+      <point x="83" y="342"/>
+      <point x="83" y="164" type="curve" smooth="yes"/>
+      <point x="83" y="64"/>
+      <point x="142" y="-10"/>
+      <point x="290" y="-10" type="curve" smooth="yes"/>
+      <point x="366" y="-10"/>
+      <point x="435" y="23"/>
+      <point x="485" y="80" type="curve"/>
+      <point x="484" y="90"/>
+      <point x="477" y="98"/>
+      <point x="469" y="102" type="curve"/>
+      <point x="413" y="52"/>
+      <point x="356" y="42"/>
+      <point x="306" y="42" type="curve" smooth="yes"/>
+      <point x="239" y="42"/>
+      <point x="216" y="95"/>
+      <point x="216" y="156" type="curve" smooth="yes"/>
+      <point x="216" y="244"/>
+      <point x="273" y="434"/>
+      <point x="383" y="434" type="curve" smooth="yes"/>
+      <point x="469" y="434"/>
+      <point x="478" y="382"/>
+      <point x="488" y="313" type="curve"/>
+      <point x="491" y="312"/>
+      <point x="495" y="311"/>
+      <point x="499" y="311" type="curve" smooth="yes"/>
+      <point x="508" y="311"/>
+      <point x="519" y="314"/>
+      <point x="527" y="318" type="curve"/>
+      <point x="527" y="367"/>
+      <point x="530" y="411"/>
+      <point x="537" y="462" type="curve"/>
+      <point x="498" y="462"/>
+      <point x="431" y="474"/>
+    </contour>
+    <contour>
+      <point x="407" y="530" type="line"/>
+      <point x="442" y="577"/>
+      <point x="484" y="619"/>
+      <point x="526" y="659" type="curve"/>
+      <point x="504" y="677" type="line"/>
+      <point x="462" y="650"/>
+      <point x="429" y="629"/>
+      <point x="390" y="593" type="curve"/>
+      <point x="358" y="631"/>
+      <point x="335" y="650"/>
+      <point x="299" y="677" type="curve"/>
+      <point x="273" y="659" type="line"/>
+      <point x="302" y="619"/>
+      <point x="334" y="576"/>
+      <point x="357" y="530" type="curve"/>
+    </contour>
   </outline>
   <lib>
   <dict>
   <key>com.fontlab.autolayer</key>
   <true/>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>com.fontlab.recipe</key>
   <string>c.sc+uni030C</string>
+  <key>public.markColor</key>
+  <string>0.6,0.997,1,1</string>
+  <key>public.postscript.hints</key>
+  <dict>
+    <key>formatVersion</key>
+    <string>1</string>
+    <key>id</key>
+    <string>23e6576ec0a56acdfcd91d53fc0f46d506070e874c9f3b7ce3527ca15136160449316a59310fbb5f677c28599017095a75605ff5c7af4edb47dbf45880c37281</string>
+    <key>hintSetList</key>
+    <array>
+      <dict>
+        <key>stems</key>
+        <array>
+          <string>hstem -10 52</string>
+          <string>hstem 434 40</string>
+          <string>hstem 462 -20</string>
+          <string>hstem 688 -20</string>
+          <string>vstem 83 133</string>
+          <string>vstem 161 253</string>
+        </array>
+      </dict>
+    </array>
+  </dict>
   </dict>
   </lib>
 </glyph>

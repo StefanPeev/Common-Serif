@@ -3,7 +3,6 @@
   <advance width="493"/>
   <unicode hex="0188"/>
   <outline>
-    <component base="c"/>
     <contour>
       <point x="555" y="420" type="curve" smooth="yes"/>
       <point x="580" y="420"/>
@@ -22,5 +21,67 @@
       <point x="522" y="429"/>
       <point x="539" y="420"/>
     </contour>
+    <contour>
+      <point x="421" y="87" type="curve"/>
+      <point x="421" y="98"/>
+      <point x="408" y="118"/>
+      <point x="400" y="118" type="curve"/>
+      <point x="356" y="81"/>
+      <point x="323" y="66"/>
+      <point x="292" y="66" type="curve" smooth="yes"/>
+      <point x="239" y="66"/>
+      <point x="204" y="110"/>
+      <point x="204" y="184" type="curve" smooth="yes"/>
+      <point x="204" y="284"/>
+      <point x="267" y="397"/>
+      <point x="328" y="397" type="curve" smooth="yes"/>
+      <point x="350" y="397"/>
+      <point x="369" y="381"/>
+      <point x="369" y="358" type="curve" smooth="yes"/>
+      <point x="369" y="346"/>
+      <point x="364" y="334"/>
+      <point x="364" y="321" type="curve" smooth="yes"/>
+      <point x="364" y="296"/>
+      <point x="383" y="279"/>
+      <point x="409" y="279" type="curve" smooth="yes"/>
+      <point x="446" y="279"/>
+      <point x="476" y="314"/>
+      <point x="476" y="354" type="curve" smooth="yes"/>
+      <point x="476" y="405"/>
+      <point x="427" y="439"/>
+      <point x="354" y="439" type="curve" smooth="yes"/>
+      <point x="206" y="439"/>
+      <point x="72" y="300"/>
+      <point x="72" y="143" type="curve" smooth="yes"/>
+      <point x="72" y="41"/>
+      <point x="128" y="-10"/>
+      <point x="235" y="-10" type="curve" smooth="yes"/>
+      <point x="295" y="-10"/>
+      <point x="373" y="31"/>
+    </contour>
   </outline>
+  <lib>
+  <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
+  <key>public.postscript.hints</key>
+  <dict>
+    <key>formatVersion</key>
+    <string>1</string>
+    <key>id</key>
+    <string>fbff26bfbe1816e285d7107ef0f2421989539e317954fced5df208a4140644413828da539b536266c3dc2388a1de4f0f4d8710378ea01431da8930693a560da6</string>
+    <key>hintSetList</key>
+    <array>
+      <dict>
+        <key>stems</key>
+        <array>
+          <string>hstem -10 76</string>
+          <string>hstem 402 42</string>
+          <string>vstem 72 132</string>
+        </array>
+      </dict>
+    </array>
+  </dict>
+  </dict>
+  </lib>
 </glyph>

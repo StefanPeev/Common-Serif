@@ -32,7 +32,7 @@
     </contour>
     <contour>
       <point x="-156" y="731" type="curve"/>
-      <point x="-216" y="624" type="line" smooth="yes"/>
+      <point x="-216" y="624" type="line"/>
       <point x="-221" y="616"/>
       <point x="-225" y="608"/>
       <point x="-225" y="599" type="curve" smooth="yes"/>
@@ -53,6 +53,8 @@
   </outline>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>public.postscript.hints</key>
   <dict>
     <key>formatVersion</key>

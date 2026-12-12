@@ -4,7 +4,7 @@
   <outline>
     <contour>
       <point x="-107" y="707" type="curve"/>
-      <point x="-154" y="626" type="line" smooth="yes"/>
+      <point x="-154" y="626" type="line"/>
       <point x="-158" y="618"/>
       <point x="-160" y="613"/>
       <point x="-160" y="609" type="curve" smooth="yes"/>
@@ -54,6 +54,8 @@
   <guideline angle="0" x="0" y="500"/>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>public.markColor</key>
   <string>0.6,1,0.602,1</string>
   </dict>

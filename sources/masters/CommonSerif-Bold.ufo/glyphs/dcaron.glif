@@ -4,21 +4,41 @@
   <unicode hex="010F"/>
   <anchor x="293" y="740" name="top"/>
   <anchor x="277" y="-60" name="b.minus-60"/>
-  <anchor x="549" y="652" name="apostrophe"/>
   <outline>
     <component base="d"/>
-    <component base="quoteright" xOffset="509.883" yOffset="20"/>
+    <contour>
+      <point x="605.883" y="814" type="curve" smooth="yes"/>
+      <point x="571.883" y="814"/>
+      <point x="542.883" y="785"/>
+      <point x="542.883" y="751" type="curve" smooth="yes"/>
+      <point x="542.883" y="721"/>
+      <point x="559.883" y="698"/>
+      <point x="582.883" y="693" type="curve" smooth="yes"/>
+      <point x="591.883" y="691" type="line" smooth="yes"/>
+      <point x="604.883" y="688"/>
+      <point x="618.883" y="678"/>
+      <point x="618.883" y="660" type="curve" smooth="yes"/>
+      <point x="618.883" y="634"/>
+      <point x="567.883" y="563"/>
+      <point x="522.883" y="551" type="curve"/>
+      <point x="517.883" y="538"/>
+      <point x="518.883" y="528"/>
+      <point x="529.883" y="520" type="curve"/>
+      <point x="603.883" y="532"/>
+      <point x="692.883" y="612"/>
+      <point x="692.883" y="691" type="curve" smooth="yes"/>
+      <point x="692.883" y="772"/>
+      <point x="663.883" y="814"/>
+    </contour>
   </outline>
   <lib>
   <dict>
-  <key>com.fontlab.autolayer</key>
+  <key>com.fontlab.caretAnchors</key>
   <true/>
   <key>com.fontlab.metricsLeft</key>
   <string>=d</string>
   <key>com.fontlab.metricsRight</key>
   <string>=d+10</string>
-  <key>com.fontlab.recipe</key>
-  <string>=d+quoteright@520,520</string>
   </dict>
   </lib>
 </glyph>

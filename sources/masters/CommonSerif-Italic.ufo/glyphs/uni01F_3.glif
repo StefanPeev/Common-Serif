@@ -4,7 +4,6 @@
   <unicode hex="01F3"/>
   <anchor x="805" y="500" name="top"/>
   <anchor x="692" y="-60" name="b.minus-60"/>
-  <anchor x="579" y="658" name="apostrophe"/>
   <outline>
     <component base="d"/>
     <component base="z" xOffset="489"/>
@@ -12,6 +11,8 @@
   <lib>
   <dict>
   <key>com.fontlab.autolayer</key>
+  <true/>
+  <key>com.fontlab.caretAnchors</key>
   <true/>
   <key>com.fontlab.recipe</key>
   <string>d_z</string>

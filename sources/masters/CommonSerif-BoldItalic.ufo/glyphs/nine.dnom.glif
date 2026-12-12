@@ -2,18 +2,77 @@
 <glyph name="nine.dnom" format="2">
   <advance width="312"/>
   <outline>
-    <component base="nine.numr" xOffset="-64" yOffset="-303"/>
+    <contour>
+      <point x="39" y="-4" type="line"/>
+      <point x="140" y="4"/>
+      <point x="327" y="135"/>
+      <point x="327" y="252" type="curve" smooth="yes"/>
+      <point x="327" y="318"/>
+      <point x="278" y="356"/>
+      <point x="215" y="356" type="curve" smooth="yes"/>
+      <point x="144" y="356"/>
+      <point x="75" y="293"/>
+      <point x="75" y="221" type="curve" smooth="yes"/>
+      <point x="75" y="190"/>
+      <point x="88" y="141"/>
+      <point x="168" y="141" type="curve" smooth="yes"/>
+      <point x="182" y="141"/>
+      <point x="198" y="145"/>
+      <point x="212" y="150" type="curve"/>
+      <point x="186" y="96"/>
+      <point x="135" y="34"/>
+      <point x="44" y="17" type="curve"/>
+    </contour>
+    <contour>
+      <point x="185" y="170" type="curve" smooth="yes"/>
+      <point x="160" y="170"/>
+      <point x="154" y="192"/>
+      <point x="154" y="214" type="curve" smooth="yes"/>
+      <point x="154" y="247"/>
+      <point x="169" y="324"/>
+      <point x="208" y="324" type="curve" smooth="yes"/>
+      <point x="227" y="324"/>
+      <point x="241" y="310"/>
+      <point x="241" y="272" type="curve" smooth="yes"/>
+      <point x="241" y="240"/>
+      <point x="237" y="214"/>
+      <point x="227" y="185" type="curve"/>
+      <point x="211" y="173"/>
+      <point x="201" y="170"/>
+    </contour>
   </outline>
   <guideline angle="90" x="0" y="0"/>
   <guideline angle="0" x="0" y="-4"/>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>com.fontlab.metricsLeft</key>
   <string>=uni2079</string>
   <key>com.fontlab.metricsRight</key>
   <string>=uni2079</string>
   <key>com.fontlab.recipe</key>
   <string>nine.numr</string>
+  <key>public.postscript.hints</key>
+  <dict>
+    <key>formatVersion</key>
+    <string>1</string>
+    <key>id</key>
+    <string>1482dd6174e3298433ba9fb529c86d86c2101df383946b9e05bc88e906817383d184219b9bc30048bd92cb7123ae313e5348f4256a3b5a40e51b989adaeb4afe</string>
+    <key>hintSetList</key>
+    <array>
+      <dict>
+        <key>stems</key>
+        <array>
+          <string>hstem -85 -21</string>
+          <string>hstem 39 29</string>
+          <string>hstem 222 32</string>
+          <string>vstem 55 77</string>
+          <string>vstem 218 76</string>
+        </array>
+      </dict>
+    </array>
+  </dict>
   </dict>
   </lib>
 </glyph>

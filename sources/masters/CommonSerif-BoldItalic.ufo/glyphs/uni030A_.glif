@@ -3,27 +3,60 @@
   <unicode hex="030A"/>
   <anchor x="-75" y="500" name="_t.ring"/>
   <outline>
-    <component base="ring" xOffset="-385" yOffset="-86"/>
+    <contour>
+      <point x="-144" y="570" type="curve" smooth="yes"/>
+      <point x="-144" y="531"/>
+      <point x="-113" y="500"/>
+      <point x="-71" y="500" type="curve" smooth="yes"/>
+      <point x="-19" y="500"/>
+      <point x="33" y="549"/>
+      <point x="33" y="600" type="curve" smooth="yes"/>
+      <point x="33" y="639"/>
+      <point x="2" y="668"/>
+      <point x="-39" y="668" type="curve" smooth="yes"/>
+      <point x="-92" y="668"/>
+      <point x="-144" y="620"/>
+    </contour>
+    <contour>
+      <point x="-43" y="639" type="curve" smooth="yes"/>
+      <point x="-19" y="639"/>
+      <point x="-4" y="624"/>
+      <point x="-4" y="599" type="curve" smooth="yes"/>
+      <point x="-4" y="563"/>
+      <point x="-35" y="529"/>
+      <point x="-67" y="529" type="curve" smooth="yes"/>
+      <point x="-91" y="529"/>
+      <point x="-107" y="547"/>
+      <point x="-107" y="573" type="curve" smooth="yes"/>
+      <point x="-107" y="609"/>
+      <point x="-78" y="639"/>
+    </contour>
   </outline>
   <guideline angle="0" x="0" y="500"/>
   <guideline angle="78" x="-179" y="11"/>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>public.postscript.hints</key>
   <dict>
     <key>formatVersion</key>
     <string>1</string>
     <key>id</key>
-    <string>w0</string>
+    <string>6e104b91a5d3047c01651f1da595f2da58bcc4b9f34ef392e16110840cf750f5017626fbc0afe98fc4fb64cd8fb6cb761a7ff491235616cbea004437b1f759a1</string>
     <key>hintSetList</key>
     <array>
       <dict>
         <key>stems</key>
         <array>
+          <string>hstem 502 27</string>
           <string>hstem 570 34</string>
+          <string>hstem 641 27</string>
           <string>hstem 702 34</string>
           <string>vstem -255 38</string>
+          <string>vstem -154 37</string>
           <string>vstem -122 38</string>
+          <string>vstem -17 37</string>
         </array>
       </dict>
     </array>

@@ -3,8 +3,6 @@
   <advance width="504"/>
   <unicode hex="0133"/>
   <outline>
-    <component base="dotaccent" xOffset="249" yOffset="-30"/>
-    <component base="dotaccent" xOffset="-1" yOffset="-30"/>
     <contour>
       <point x="170" y="321" type="curve" smooth="yes"/>
       <point x="132" y="154" type="line" smooth="yes"/>
@@ -105,19 +103,49 @@
       <point x="179" y="372" type="curve" smooth="yes"/>
       <point x="179" y="370"/>
       <point x="179" y="367"/>
-      <point x="178" y="364" type="curve" smooth="yes"/>
+      <point x="178" y="364" type="curve"/>
       <point x="177" y="355"/>
       <point x="175" y="342"/>
+    </contour>
+    <contour>
+      <point x="428" y="547" type="curve" smooth="yes"/>
+      <point x="428" y="521"/>
+      <point x="449" y="500"/>
+      <point x="475" y="500" type="curve" smooth="yes"/>
+      <point x="501" y="500"/>
+      <point x="522" y="521"/>
+      <point x="522" y="547" type="curve" smooth="yes"/>
+      <point x="522" y="573"/>
+      <point x="501" y="594"/>
+      <point x="475" y="594" type="curve" smooth="yes"/>
+      <point x="449" y="594"/>
+      <point x="428" y="573"/>
+    </contour>
+    <contour>
+      <point x="178" y="547" type="curve" smooth="yes"/>
+      <point x="178" y="521"/>
+      <point x="199" y="500"/>
+      <point x="225" y="500" type="curve" smooth="yes"/>
+      <point x="251" y="500"/>
+      <point x="272" y="521"/>
+      <point x="272" y="547" type="curve" smooth="yes"/>
+      <point x="272" y="573"/>
+      <point x="251" y="594"/>
+      <point x="225" y="594" type="curve" smooth="yes"/>
+      <point x="199" y="594"/>
+      <point x="178" y="573"/>
     </contour>
   </outline>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>public.postscript.hints</key>
   <dict>
     <key>formatVersion</key>
     <string>1</string>
     <key>id</key>
-    <string>0013cad5f02e2e16b01ed1a093e66ee656627b53fd429e292b95913fddb8d6dcc23c82bb3fafce2e04518f7f25867868ce1be143e202586445395954bc788473</string>
+    <string>e9ff5944f8742192471290688d01827a7e2e67408c0814ca5dbd639b5fd2bf483172028c6b3f37b5ccb40b5d246a73021bad2cc33c05afd67d31dc81b26e3c82</string>
     <key>hintSetList</key>
     <array>
       <dict>
@@ -128,10 +156,14 @@
           <string>hstem 394 43</string>
           <string>hstem 436 -20</string>
           <string>hstem 522 96</string>
+          <string>hstem 562 96</string>
+          <string>hstem 658 -20</string>
           <string>vstem 117 77</string>
           <string>vstem 205 96</string>
+          <string>vstem 248 96</string>
           <string>vstem 372 149</string>
           <string>vstem 456 96</string>
+          <string>vstem 498 96</string>
         </array>
       </dict>
     </array>

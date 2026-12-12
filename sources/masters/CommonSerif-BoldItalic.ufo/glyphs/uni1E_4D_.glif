@@ -6,15 +6,120 @@
   <anchor x="224" y="-60" name="b.minus-60"/>
   <anchor x="435" y="393" name="t.horn"/>
   <outline>
-    <component base="o"/>
-    <component base="uni03030301" xOffset="415"/>
+    <contour>
+      <point x="333" y="439" type="line"/>
+      <point x="460" y="439"/>
+      <point x="499" y="331"/>
+      <point x="499" y="267" type="curve" smooth="yes"/>
+      <point x="499" y="126"/>
+      <point x="368" y="-10"/>
+      <point x="228" y="-10" type="curve"/>
+      <point x="278" y="42" type="line"/>
+      <point x="329" y="42"/>
+      <point x="368" y="127"/>
+      <point x="368" y="239" type="curve" smooth="yes"/>
+      <point x="368" y="359"/>
+      <point x="310" y="387"/>
+      <point x="283" y="387" type="curve"/>
+    </contour>
+    <contour>
+      <point x="228" y="-10" type="line"/>
+      <point x="101" y="-10"/>
+      <point x="62" y="98"/>
+      <point x="62" y="162" type="curve" smooth="yes"/>
+      <point x="62" y="303"/>
+      <point x="193" y="439"/>
+      <point x="333" y="439" type="curve"/>
+      <point x="283" y="387" type="line"/>
+      <point x="232" y="387"/>
+      <point x="193" y="302"/>
+      <point x="193" y="190" type="curve" smooth="yes"/>
+      <point x="193" y="70"/>
+      <point x="251" y="42"/>
+      <point x="278" y="42" type="curve"/>
+    </contour>
+    <contour>
+      <point x="390" y="570" type="curve" smooth="yes"/>
+      <point x="401" y="570"/>
+      <point x="418" y="577"/>
+      <point x="433" y="613" type="curve"/>
+      <point x="444" y="613"/>
+      <point x="454" y="607"/>
+      <point x="455" y="599" type="curve"/>
+      <point x="435" y="541"/>
+      <point x="400" y="500"/>
+      <point x="370" y="500" type="curve" smooth="yes"/>
+      <point x="352" y="500"/>
+      <point x="337" y="507"/>
+      <point x="322" y="521" type="curve"/>
+      <point x="308" y="535"/>
+      <point x="292" y="538"/>
+      <point x="279" y="538" type="curve" smooth="yes"/>
+      <point x="261" y="538"/>
+      <point x="247" y="536"/>
+      <point x="235" y="498" type="curve"/>
+      <point x="226" y="498"/>
+      <point x="216" y="505"/>
+      <point x="214" y="510" type="curve"/>
+      <point x="233" y="561"/>
+      <point x="265" y="609"/>
+      <point x="292" y="609" type="curve" smooth="yes"/>
+      <point x="317" y="609"/>
+      <point x="334" y="600"/>
+      <point x="348" y="584" type="curve"/>
+      <point x="361" y="570"/>
+      <point x="381" y="570"/>
+    </contour>
+    <contour>
+      <point x="381" y="720" type="line"/>
+      <point x="383" y="721"/>
+      <point x="389" y="722"/>
+      <point x="392" y="722" type="curve" smooth="yes"/>
+      <point x="413" y="722"/>
+      <point x="435" y="708"/>
+      <point x="440" y="700" type="curve"/>
+      <point x="442" y="691" type="line"/>
+      <point x="366" y="617" type="line" smooth="yes"/>
+      <point x="360" y="611"/>
+      <point x="350" y="609"/>
+      <point x="345" y="609" type="curve" smooth="yes"/>
+      <point x="333" y="609"/>
+      <point x="329" y="619"/>
+      <point x="329" y="625" type="curve" smooth="yes"/>
+      <point x="329" y="630"/>
+      <point x="330" y="633"/>
+      <point x="332" y="637" type="curve"/>
+    </contour>
   </outline>
   <lib>
   <dict>
   <key>com.fontlab.autolayer</key>
   <true/>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>com.fontlab.recipe</key>
   <string>o+uni03030301</string>
+  <key>public.markColor</key>
+  <string>0.6,0.997,1,1</string>
+  <key>public.postscript.hints</key>
+  <dict>
+    <key>formatVersion</key>
+    <string>1</string>
+    <key>id</key>
+    <string>f383e883a68d0169faecb0959683fdcdb31297e68026eb5ecc0d6d2da5994a93fed9760fde6888f8ba3822985c07663ab5d4c09173023e600ae6584e986127e3</string>
+    <key>hintSetList</key>
+    <array>
+      <dict>
+        <key>stems</key>
+        <array>
+          <string>hstem -10 42</string>
+          <string>hstem 397 42</string>
+          <string>vstem 67 129</string>
+          <string>vstem 371 129</string>
+        </array>
+      </dict>
+    </array>
+  </dict>
   </dict>
   </lib>
 </glyph>

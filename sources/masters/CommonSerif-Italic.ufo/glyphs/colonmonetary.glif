@@ -6,13 +6,78 @@
   <anchor x="222" y="10" name="b.cedilla"/>
   <anchor x="166" y="-60" name="b.minus-60"/>
   <outline>
-    <component base="c"/>
-    <component base="fraction" xOffset="177" yOffset="-60"/>
+    <contour>
+      <point x="394" y="109" type="curve"/>
+      <point x="391" y="119"/>
+      <point x="381" y="126"/>
+      <point x="372" y="126" type="curve"/>
+      <point x="323" y="72"/>
+      <point x="285" y="49"/>
+      <point x="247" y="49" type="curve" smooth="yes"/>
+      <point x="194" y="49"/>
+      <point x="165" y="92"/>
+      <point x="165" y="178" type="curve" smooth="yes"/>
+      <point x="165" y="303"/>
+      <point x="227" y="408"/>
+      <point x="308" y="408" type="curve" smooth="yes"/>
+      <point x="337" y="408"/>
+      <point x="354" y="395"/>
+      <point x="354" y="373" type="curve" smooth="yes"/>
+      <point x="354" y="355"/>
+      <point x="344" y="346"/>
+      <point x="344" y="331" type="curve" smooth="yes"/>
+      <point x="344" y="312"/>
+      <point x="359" y="297"/>
+      <point x="379" y="297" type="curve" smooth="yes"/>
+      <point x="402" y="297"/>
+      <point x="423" y="318"/>
+      <point x="423" y="343" type="curve" smooth="yes"/>
+      <point x="423" y="409"/>
+      <point x="388" y="439"/>
+      <point x="311" y="439" type="curve" smooth="yes"/>
+      <point x="190" y="439"/>
+      <point x="83" y="303"/>
+      <point x="83" y="154" type="curve" smooth="yes"/>
+      <point x="83" y="53"/>
+      <point x="132" y="-10"/>
+      <point x="209" y="-10" type="curve" smooth="yes"/>
+      <point x="273" y="-10"/>
+      <point x="340" y="33"/>
+    </contour>
+    <contour>
+      <point x="480" y="597" type="line"/>
+      <point x="14" y="-70" type="line"/>
+      <point x="55" y="-70" type="line"/>
+      <point x="522" y="597" type="line"/>
+    </contour>
   </outline>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>com.fontlab.recipe</key>
   <string>c+bar+bar%</string>
+  <key>public.postscript.hints</key>
+  <dict>
+    <key>formatVersion</key>
+    <string>1</string>
+    <key>id</key>
+    <string>40795cbe489a8d213631da57c4ec36dc4918111068ccd3c5374c4e988fa5d5f08549c2950fb54f01e477aea27a722c3121d1903a72e24aa004dc03074cfc4dda</string>
+    <key>hintSetList</key>
+    <array>
+      <dict>
+        <key>stems</key>
+        <array>
+          <string>hstem -114 655</string>
+          <string>hstem -10 59</string>
+          <string>hstem 408 31</string>
+          <string>vstem -57 500</string>
+          <string>vstem 83 82</string>
+          <string>vstem 354 69</string>
+        </array>
+      </dict>
+    </array>
+  </dict>
   </dict>
   </lib>
 </glyph>

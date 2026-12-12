@@ -3,25 +3,57 @@
   <unicode hex="030A"/>
   <anchor x="-75" y="500" name="_t.ring"/>
   <outline>
-    <component base="ring" xOffset="-375" yOffset="-88"/>
+    <contour>
+      <point x="-146" y="568" type="curve" smooth="yes"/>
+      <point x="-146" y="529"/>
+      <point x="-116" y="500"/>
+      <point x="-75" y="500" type="curve" smooth="yes"/>
+      <point x="-22" y="500"/>
+      <point x="31" y="548"/>
+      <point x="31" y="597" type="curve" smooth="yes"/>
+      <point x="31" y="636"/>
+      <point x="0" y="666"/>
+      <point x="-42" y="666" type="curve" smooth="yes"/>
+      <point x="-95" y="666"/>
+      <point x="-146" y="618"/>
+    </contour>
+    <contour>
+      <point x="-47" y="639" type="curve" smooth="yes"/>
+      <point x="-23" y="639"/>
+      <point x="-7" y="623"/>
+      <point x="-7" y="597" type="curve" smooth="yes"/>
+      <point x="-7" y="560"/>
+      <point x="-36" y="527"/>
+      <point x="-69" y="527" type="curve" smooth="yes"/>
+      <point x="-93" y="527"/>
+      <point x="-108" y="544"/>
+      <point x="-108" y="570" type="curve" smooth="yes"/>
+      <point x="-108" y="607"/>
+      <point x="-80" y="639"/>
+    </contour>
   </outline>
   <guideline angle="0" x="0" y="500"/>
   <guideline angle="78" x="-179" y="11"/>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>public.postscript.hints</key>
   <dict>
     <key>formatVersion</key>
     <string>1</string>
     <key>id</key>
-    <string>w0</string>
+    <string>b784474e7322c98cf095ab8b1e74246cda5e0cbac17c9a6cc7a32b561dc23fcee7f41fbb0f30aa8c7601bfa8bc92fb4734dd7abc9d854cac3dc744a265cd7cb9</string>
     <key>hintSetList</key>
     <array>
       <dict>
         <key>stems</key>
         <array>
+          <string>hstem 500 27</string>
           <string>hstem 570 27</string>
+          <string>hstem 639 27</string>
           <string>hstem 709 27</string>
+          <string>vstem -146 177</string>
           <string>vstem -137 177</string>
         </array>
       </dict>

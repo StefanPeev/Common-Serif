@@ -22,7 +22,7 @@
       <point x="306" y="754" type="curve" smooth="yes"/>
       <point x="265" y="704"/>
       <point x="216" y="651"/>
-      <point x="152" y="596" type="curve" smooth="yes"/>
+      <point x="152" y="596" type="curve"/>
       <point x="148" y="593"/>
       <point x="143" y="585"/>
       <point x="143" y="574" type="curve" smooth="yes"/>
@@ -64,6 +64,8 @@
   <guideline angle="0" x="0" y="785"/>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>com.fontlab.metricsLeft</key>
   <string>=25</string>
   <key>com.fontlab.metricsRight</key>

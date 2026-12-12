@@ -3,14 +3,13 @@
   <advance width="199"/>
   <unicode hex="1FFD"/>
   <anchor x="224" y="500" name="_t.gr_UC"/>
-  <anchor x="224" y="500" name="_t.gr_LC"/>
   <outline>
     <contour>
       <point x="266" y="683" type="curve" smooth="yes"/>
       <point x="255" y="683"/>
       <point x="242" y="677"/>
-      <point x="235" y="666" type="curve" smooth="yes"/>
-      <point x="152" y="523" type="line" smooth="yes"/>
+      <point x="235" y="666" type="curve"/>
+      <point x="152" y="523" type="line"/>
       <point x="150" y="520"/>
       <point x="148" y="515"/>
       <point x="148" y="514" type="curve"/>
@@ -19,17 +18,19 @@
       <point x="160" y="500" type="curve" smooth="yes"/>
       <point x="165" y="500"/>
       <point x="170" y="504"/>
-      <point x="173" y="508" type="curve" smooth="yes"/>
+      <point x="173" y="508" type="curve"/>
       <point x="291" y="630" type="line" smooth="yes"/>
       <point x="296" y="635"/>
       <point x="298" y="641"/>
-      <point x="299" y="645" type="curve" smooth="yes"/>
+      <point x="299" y="645" type="curve"/>
       <point x="303" y="665"/>
       <point x="286" y="683"/>
     </contour>
   </outline>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>public.markColor</key>
   <string>0.999,1,0.6,1</string>
   <key>public.postscript.hints</key>

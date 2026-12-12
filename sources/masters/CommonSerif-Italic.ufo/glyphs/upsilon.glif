@@ -2,7 +2,6 @@
 <glyph name="upsilon" format="2">
   <advance width="455"/>
   <unicode hex="03C5"/>
-  <anchor x="354" y="500" name="t.gr_LC"/>
   <anchor x="224" y="-60" name="b.minus-60"/>
   <outline>
     <contour>
@@ -15,13 +14,13 @@
       <point x="384" y="402" type="curve" smooth="yes"/>
       <point x="384" y="391"/>
       <point x="388" y="383"/>
-      <point x="393" y="377" type="curve" smooth="yes"/>
+      <point x="393" y="377" type="curve"/>
       <point x="399" y="371"/>
       <point x="407" y="367"/>
-      <point x="414" y="360" type="curve" smooth="yes"/>
+      <point x="414" y="360" type="curve"/>
       <point x="421" y="354"/>
       <point x="427" y="345"/>
-      <point x="431" y="332" type="curve" smooth="yes"/>
+      <point x="431" y="332" type="curve"/>
       <point x="434" y="324"/>
       <point x="436" y="313"/>
       <point x="436" y="299" type="curve" smooth="yes"/>
@@ -67,6 +66,8 @@
   </outline>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>public.markColor</key>
   <string>0.999,1,0.6,1</string>
   <key>public.postscript.hints</key>

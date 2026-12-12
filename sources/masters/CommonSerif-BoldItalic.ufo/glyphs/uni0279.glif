@@ -3,26 +3,87 @@
   <advance width="381"/>
   <unicode hex="0279"/>
   <outline>
-    <component base="r" xScale="-1" yScale="-1" xOffset="501" yOffset="429"/>
+    <contour>
+      <point x="404" y="412" type="curve" smooth="yes"/>
+      <point x="404" y="436"/>
+      <point x="386" y="439"/>
+      <point x="338" y="439" type="curve" smooth="yes"/>
+      <point x="290" y="439"/>
+      <point x="280" y="400"/>
+      <point x="269" y="357" type="curve" smooth="yes"/>
+      <point x="231" y="201" type="line"/>
+      <point x="183" y="114"/>
+      <point x="155" y="78"/>
+      <point x="127" y="78" type="curve" smooth="yes"/>
+      <point x="115" y="78"/>
+      <point x="109" y="84"/>
+      <point x="102" y="93" type="curve"/>
+      <point x="93" y="103"/>
+      <point x="78" y="119"/>
+      <point x="61" y="119" type="curve" smooth="yes"/>
+      <point x="29" y="119"/>
+      <point x="7" y="83"/>
+      <point x="7" y="49" type="curve" smooth="yes"/>
+      <point x="7" y="14"/>
+      <point x="34" y="-10"/>
+      <point x="69" y="-10" type="curve" smooth="yes"/>
+      <point x="114" y="-10"/>
+      <point x="171" y="27"/>
+      <point x="215" y="120" type="curve"/>
+      <point x="218" y="118" type="line"/>
+      <point x="215" y="104" type="line" smooth="yes"/>
+      <point x="207" y="67"/>
+      <point x="205" y="33"/>
+      <point x="205" y="17" type="curve" smooth="yes"/>
+      <point x="205" y="3"/>
+      <point x="216" y="-7"/>
+      <point x="229" y="-7" type="curve"/>
+      <point x="265" y="0"/>
+      <point x="348" y="6"/>
+      <point x="395" y="6" type="curve"/>
+      <point x="402" y="14"/>
+      <point x="403" y="35"/>
+      <point x="397" y="44" type="curve"/>
+      <point x="357" y="47" type="line" smooth="yes"/>
+      <point x="343" y="48"/>
+      <point x="339" y="65"/>
+      <point x="339" y="77" type="curve" smooth="yes"/>
+      <point x="339" y="94"/>
+      <point x="347" y="150"/>
+      <point x="354" y="186" type="curve" smooth="yes"/>
+      <point x="391" y="357" type="line" smooth="yes"/>
+      <point x="395" y="377"/>
+      <point x="404" y="402"/>
+    </contour>
   </outline>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>public.postscript.hints</key>
   <dict>
     <key>formatVersion</key>
     <string>1</string>
     <key>id</key>
-    <string>w381</string>
+    <string>fac910799238e3b28ffdc8d8fb95bea0a30ec016acbe5d8b2cbe6b1f83855adf6148bef7ade6bd956fa8b7cab4423529cf193dd76441a012c3449d185719fe68</string>
     <key>hintSetList</key>
     <array>
       <dict>
         <key>stems</key>
         <array>
           <string>hstem -15 107</string>
+          <string>hstem -10 129</string>
+          <string>hstem -10 88</string>
+          <string>hstem 11 -21</string>
+          <string>hstem 14 -21</string>
           <string>hstem 54 38</string>
           <string>hstem 397 34</string>
+          <string>hstem 439 -20</string>
+          <string>vstem 7 397</string>
           <string>vstem 11 117</string>
           <string>vstem 11 428</string>
+          <string>vstem 205 196</string>
+          <string>vstem 205 134</string>
           <string>vstem 293 63</string>
         </array>
       </dict>

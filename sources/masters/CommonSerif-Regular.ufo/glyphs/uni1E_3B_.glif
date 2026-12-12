@@ -3,7 +3,6 @@
   <advance width="256"/>
   <unicode hex="1E3B"/>
   <anchor x="116" y="740" name="top"/>
-  <anchor x="256" y="658" name="apostrophe"/>
   <outline>
     <component base="l"/>
     <component base="uni0331" xOffset="377"/>
@@ -11,6 +10,8 @@
   <lib>
   <dict>
   <key>com.fontlab.autolayer</key>
+  <true/>
+  <key>com.fontlab.caretAnchors</key>
   <true/>
   <key>com.fontlab.recipe</key>
   <string>l+uni0331</string>

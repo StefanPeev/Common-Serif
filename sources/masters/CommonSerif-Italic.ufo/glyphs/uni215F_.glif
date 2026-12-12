@@ -3,7 +3,6 @@
   <advance width="338"/>
   <unicode hex="215F"/>
   <outline>
-    <component base="fraction" xOffset="316"/>
     <contour>
       <point x="227" y="589" type="curve" smooth="yes"/>
       <point x="239" y="589"/>
@@ -37,7 +36,7 @@
       <point x="300" y="656" type="curve" smooth="yes"/>
       <point x="295" y="656"/>
       <point x="283" y="652"/>
-      <point x="279" y="650" type="curve" smooth="yes"/>
+      <point x="279" y="650" type="curve"/>
       <point x="237" y="627"/>
       <point x="209" y="616"/>
       <point x="163" y="600" type="curve"/>
@@ -47,10 +46,18 @@
       <point x="183" y="580"/>
       <point x="214" y="589"/>
     </contour>
+    <contour>
+      <point x="619" y="657" type="line"/>
+      <point x="153" y="-10" type="line"/>
+      <point x="194" y="-10" type="line"/>
+      <point x="661" y="657" type="line"/>
+    </contour>
   </outline>
   <guideline angle="0" x="0" y="657"/>
   <lib>
   <dict>
+  <key>com.fontlab.caretAnchors</key>
+  <true/>
   <key>com.fontlab.metricsLeft</key>
   <string>=uni00B9</string>
   <key>public.postscript.hints</key>
@@ -58,13 +65,15 @@
     <key>formatVersion</key>
     <string>1</string>
     <key>id</key>
-    <string>b3642afe88e933a996699b93c7bef67e0af75264b30559bce55fba844ed2d6e65ae2e2144821ff16b99571d6ca159a371144a78fea3549abdaa1437701ad1503</string>
+    <string>6ac8340667d49f02b01d00249211af5d836287ed70a77c71cbd25fc3230fb64211ace8922b6e8dbfad4ce1f0dcd2df1b9f71c4e697f574210158a0ee89cb9c3a</string>
     <key>hintSetList</key>
     <array>
       <dict>
         <key>stems</key>
         <array>
+          <string>hstem -54 655</string>
           <string>hstem 316 26</string>
+          <string>vstem 82 500</string>
           <string>vstem 84 570</string>
         </array>
       </dict>
