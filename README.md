@@ -5,6 +5,8 @@
 [![Universal Profile Checks](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/StefanPeev/Common-Serif/main/badges/UniversalProfileChecks.json)](https://stefanpeev.github.io/Common-Serif/badges/report.html)
 [![Font File Checks](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/StefanPeev/Common-Serif/main/badges/FontFileChecks.json)](https://stefanpeev.github.io/Common-Serif/badges/report.html)
 [![Glyph Set Checks](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/StefanPeev/Common-Serif/main/badges/GlyphSetChecks.json)](https://stefanpeev.github.io/Common-Serif/badges/report.html)
+[![Latest Release](https://img.shields.io/github/v/release/StefanPeev/Common-Serif)](https://github.com/StefanPeev/Common-Serif/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/StefanPeev/Common-Serif/total)](https://github.com/StefanPeev/Common-Serif/releases)
 
 ![Sample Image](/images/CommonSerif_950x475_01.jpg)
 
@@ -58,7 +60,7 @@ Examples
 --------
 
 + See [images](/images/) and [Gallery](/images/Gallery.md).  
-+ [Test fonts in real time](https://stefanpeev.github.io/Common-Serif/)  
++ 🌐 [Interactive Font Specimen (Live Preview)](https://stefanpeev.github.io/Common-Serif/)  
 
 Unicode Support
 ---------------
