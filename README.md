@@ -59,7 +59,7 @@ SIL Open Font License [OFL](documentation/OFL.txt)
 Examples
 --------
 
-+ See [images](/images/) and [Gallery](/images/Gallery.md).  
++ 👁️ See [images](/images/) and [Gallery](/images/Gallery.md).  
 + 🌐 [Interactive Font Specimen (Live Preview)](https://stefanpeev.github.io/Common-Serif/)  
 
 Unicode Support
