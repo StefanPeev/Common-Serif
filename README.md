@@ -1,10 +1,10 @@
 [![Build and Package Fonts](https://github.com/StefanPeev/Common-Serif/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/StefanPeev/Common-Serif/actions/workflows/build.yml)
 [![Fontspector QA](https://github.com/StefanPeev/Common-Serif/actions/workflows/fontspector.yml/badge.svg)](https://github.com/StefanPeev/Common-Serif/actions/workflows/fontspector.yml)
-![Fontspector QA Summary](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/StefanPeev/Common-Serif/main/badges/FontspectorQA.json)
-![OpenType Specifications Checks](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/StefanPeev/Common-Serif/main/badges/OpentypeSpecificationChecks.json)
-![Universal Profile Checks](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/StefanPeev/Common-Serif/main/badges/UniversalProfileChecks.json)
-![Font File Checks](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/StefanPeev/Common-Serif/main/badges/FontFileChecks.json)
-![Glyph Set Checks](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/StefanPeev/Common-Serif/main/badges/GlyphSetChecks.json)
+[![Fontspector QA Summary](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/StefanPeev/Common-Serif/main/badges/FontspectorQA.json)](https://stefanpeev.github.io/Common-Serif/badges/report.html)
+[![OpenType Specifications Checks](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/StefanPeev/Common-Serif/main/badges/OpentypeSpecificationChecks.json)](https://stefanpeev.github.io/Common-Serif/badges/report.html)
+[![Universal Profile Checks](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/StefanPeev/Common-Serif/main/badges/UniversalProfileChecks.json)](https://stefanpeev.github.io/Common-Serif/badges/report.html)
+[![Font File Checks](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/StefanPeev/Common-Serif/main/badges/FontFileChecks.json)](https://stefanpeev.github.io/Common-Serif/badges/report.html)
+[![Glyph Set Checks](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/StefanPeev/Common-Serif/main/badges/GlyphSetChecks.json)](https://stefanpeev.github.io/Common-Serif/badges/report.html)
 
 ![Sample Image](/images/CommonSerif_950x475_01.jpg)
 
