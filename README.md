@@ -58,6 +58,7 @@ Examples
 --------
 
 See [images](/images/) and [Gallery](/images/Gallery.md).
+[Test the fonts in real time](https://stefanpeev.github.io/Common-Serif/)
 
 Unicode Support
 ---------------
