@@ -1,0 +1,27 @@
+name: Fontspector QA
+
+on: [push, pull_request]
+
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Fontspector
+        uses: fonttools/setup-fontspector@main
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Run Fontspector and generate badges
+        run: |
+          mkdir -p badges
+          fontspector --profile opentype --badges badges/fonts/instance_ttf/*.ttf
+          fontspector --profile universal --badges badges/fonts/instance_ttf/*.ttf
+
+      - name: Commit badges to repository (or a separate branch)
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Update Fontspector QA badges"
+          file_pattern: "badges/**"
