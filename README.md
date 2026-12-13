@@ -1,4 +1,5 @@
 [![Build and Package Fonts](https://github.com/StefanPeev/Common-Serif/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/StefanPeev/Common-Serif/actions/workflows/build.yml)
+[![Fontspector QA](https://github.com/StefanPeev/Common-Serif/actions/workflows/fontspector.yml/badge.svg)](https://github.com/StefanPeev/Common-Serif/actions/workflows/fontspector.yml)
 
 ![Sample Image](/images/CommonSerif_950x475_01.jpg)
 
