@@ -82,7 +82,12 @@ jobs:
           path: dist/fonts/
 
       - name: Install nfpm
-        run: go install https://github.com
+        run: |
+          DOMAIN="goreleaser.com"
+          SUB="repo"
+          echo "deb [trusted=yes] https://${SUB}.${DOMAIN}/apt/ /" | sudo tee /etc/apt/sources.list.d/goreleaser.list
+          sudo apt-get update
+          sudo apt-get install -y nfpm
 
       - name: Set script permissions
         run: chmod +x scripts/*.sh
