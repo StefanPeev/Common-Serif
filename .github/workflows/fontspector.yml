@@ -2,6 +2,9 @@ name: Fontspector QA
 
 on: [push, pull_request]
 
+permissions:
+  contents: write
+
 jobs:
   qa:
     runs-on: ubuntu-latest
@@ -19,9 +22,10 @@ jobs:
           mkdir -p badges
           fontspector --profile opentype --badges badges fonts/instance_ttf/*.ttf || true
           fontspector --profile universal --badges badges fonts/instance_ttf/*.ttf || true
+          ls -la badges/
 
-      - name: Commit badges to repository (or a separate branch)
+      - name: Commit badges to repository
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "Update Fontspector QA badges"
-          file_pattern: "badges/**"
+          file_pattern: "badges/*.json"
