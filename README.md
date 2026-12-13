@@ -3,6 +3,8 @@
 ![Fontspector QA Summary](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/StefanPeev/Common-Serif/main/badges/FontspectorQA.json)
 ![OpenType Specifications Checks](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/StefanPeev/Common-Serif/main/badges/OpentypeSpecificationChecks.json)
 ![Universal Profile Checks](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/StefanPeev/Common-Serif/main/badges/UniversalProfileChecks.json)
+![Font File Checks](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/StefanPeev/Common-Serif/main/badges/FontFileChecks.json)
+![Glyph Set Checks](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/StefanPeev/Common-Serif/main/badges/GlyphSetChecks.json)
 
 ![Sample Image](/images/CommonSerif_950x475_01.jpg)
 
