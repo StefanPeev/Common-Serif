@@ -1,8 +1,8 @@
 [![Build and Package Fonts](https://github.com/StefanPeev/Common-Serif/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/StefanPeev/Common-Serif/actions/workflows/build.yml)
 [![Fontspector QA](https://github.com/StefanPeev/Common-Serif/actions/workflows/fontspector.yml/badge.svg)](https://github.com/StefanPeev/Common-Serif/actions/workflows/fontspector.yml)
-<img alt="Fontspector QA Summary" src="https://shields.io">
-<img alt="OpenType Specifications Checks" src="https://shields.io">
-<img alt="Universal Profile Checks" src="https://shields.io">
+![Fontspector QA Summary](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/StefanPeev/Common-Serif/main/badges/FontspectorQA.json)
+![OpenType Specifications Checks](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/StefanPeev/Common-Serif/main/badges/OpentypeSpecificationChecks.json)
+![Universal Profile Checks](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/StefanPeev/Common-Serif/main/badges/UniversalProfileChecks.json)
 
 ![Sample Image](/images/CommonSerif_950x475_01.jpg)
 
