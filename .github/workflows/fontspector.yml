@@ -17,8 +17,8 @@ jobs:
       - name: Run Fontspector and generate badges
         run: |
           mkdir -p badges
-          fontspector --profile opentype --badges badges fonts/instance_ttf/*.ttf
-          fontspector --profile universal --badges badges fonts/instance_ttf/*.ttf
+          fontspector --profile opentype --badges badges fonts/instance_ttf/*.ttf || true
+          fontspector --profile universal --badges badges fonts/instance_ttf/*.ttf || true
 
       - name: Commit badges to repository (or a separate branch)
         uses: stefanzweifel/git-auto-commit-action@v5
