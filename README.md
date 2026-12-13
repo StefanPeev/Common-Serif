@@ -1,6 +1,5 @@
 [![Build and Package Fonts](https://github.com/StefanPeev/Common-Serif/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/StefanPeev/Common-Serif/actions/workflows/build.yml)
 [![Fontspector QA](https://github.com/StefanPeev/Common-Serif/actions/workflows/fontspector.yml/badge.svg)](https://github.com/StefanPeev/Common-Serif/actions/workflows/fontspector.yml)
-![Fontspector QA](https://github.com)
 ![Fontspector QA Summary](https://shields.io)
 ![OpenType Specifications Checks](https://shields.io)
 ![Universal Profile Checks](https://shields.io)
