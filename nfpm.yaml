@@ -1,0 +1,27 @@
+name: common-serif-fonts
+arch: all
+version: "${VERSION}"
+maintainer: Stefan Peev <localfonts.eu@gmail.com>
+description: |
+  Common Serif font family, designed by Stefan Peev.
+  Free-to-use multilingual serif fonts based on Libertinus Serif,
+  with extended Cyrillic support (Bulgarian, Serbian, Macedonian, Ukrainian).
+  Published under the SIL Open Font License.
+homepage: https://localfonts.eu
+license: OFL-1.1
+
+contents:
+  - src: dist/fonts/*.ttf
+    dst: /usr/share/fonts/truetype/common-serif/
+  - src: dist/fonts/*.otf
+    dst: /usr/share/fonts/opentype/common-serif/
+  - src: dist/fonts/*.woff
+    dst: /usr/share/fonts/woff/common-serif/
+  - src: dist/fonts/*.woff2
+    dst: /usr/share/fonts/woff2/common-serif/
+  - src: OFL.txt
+    dst: /usr/share/licenses/common-serif-fonts/OFL.txt
+
+scripts:
+  postinstall: scripts/postinstall.sh
+  postremove: scripts/postremove.sh
