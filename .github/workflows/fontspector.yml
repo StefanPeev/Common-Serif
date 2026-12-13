@@ -19,12 +19,16 @@ jobs:
 
       - name: Run Fontspector and generate badges
         run: |
-          mkdir -p badges
+          mkdir -p badges badges/temp_file badges/temp_glyphs
           fontspector --profile opentype --badges badges fonts/instance_ttf/*.ttf || true
           fontspector --profile universal --badges badges fonts/instance_ttf/*.ttf || true
-          ls -la badges/
+          fontspector --profile universal --check-id "font_file" --badges badges/temp_file fonts/instance_ttf/*.ttf || true
+          mv badges/temp_file/FontspectorQA.json badges/FontFileChecks.json
+          fontspector --profile universal --check-id "glyph_set" --badges badges/temp_glyphs fonts/instance_ttf/*.ttf || true
+          mv badges/temp_glyphs/FontspectorQA.json badges/GlyphSetChecks.json
+          rm -rf badges/temp_file badges/temp_glyphs
 
-      - name: Commit badges to repository
+       - name: Commit badges to repository
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "Update Fontspector QA badges"
