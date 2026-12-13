@@ -1,3 +1,5 @@
+[![Build and Package Fonts](https://github.com/StefanPeev/Common-Serif/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/StefanPeev/Common-Serif/actions/workflows/build.yml)
+
 ![Sample Image](/images/CommonSerif_950x475_01.jpg)
 
 Common Serif
