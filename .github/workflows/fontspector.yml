@@ -1,6 +1,14 @@
 name: Fontspector QA
 
-on: [push, pull_request]
+on:
+  push:
+    branches: [ main ]
+    paths-ignore:
+      - 'badges/**'
+      - 'README.md'
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -22,13 +30,18 @@ jobs:
           mkdir -p badges badges/temp_file badges/temp_glyphs
           fontspector --profile opentype --badges badges fonts/instance_ttf/*.ttf || true
           fontspector --profile universal --badges badges fonts/instance_ttf/*.ttf || true
-          fontspector --profile universal --check-id "font_file" --badges badges/temp_file fonts/instance_ttf/*.ttf || true
+          
+          fontspector --profile universal -c "font_file" --badges badges/temp_file fonts/instance_ttf/*.ttf || true
           mv badges/temp_file/FontspectorQA.json badges/FontFileChecks.json
-          fontspector --profile universal --check-id "glyph_set" --badges badges/temp_glyphs fonts/instance_ttf/*.ttf || true
+          sed -i 's/"Fontspector QA"/"Font File Checks"/g' badges/FontFileChecks.json
+          
+          fontspector --profile universal -c "glyph" --badges badges/temp_glyphs fonts/instance_ttf/*.ttf || true
           mv badges/temp_glyphs/FontspectorQA.json badges/GlyphSetChecks.json
+          sed -i 's/"Fontspector QA"/"Glyph Set Checks"/g' badges/GlyphSetChecks.json
+          
           rm -rf badges/temp_file badges/temp_glyphs
 
-       - name: Commit badges to repository
+      - name: Commit badges to repository
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "Update Fontspector QA badges"
