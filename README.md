@@ -8,7 +8,7 @@
 [![Latest Release](https://img.shields.io/github/v/release/StefanPeev/Common-Serif)](https://github.com/StefanPeev/Common-Serif/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/StefanPeev/Common-Serif/total)](https://github.com/StefanPeev/Common-Serif/releases)
 ![Styles](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/StefanPeev/Common-Serif/main/badges/Styles.json)
-![Glyph Count](https://img.shields.io/endpoint?url=https://githubusercontent.com)
+![Glyph Count](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/StefanPeev/Common-Serif/main/badges/Glyphs.json)
 [![GitHub Sponsors](https://img.shields.io)](https://github.com)
 [![Live Specimen](https://shields.io)](https://stefanpeev.github.io/Common-Serif/)
 ![Sample Image](/images/CommonSerif_950x475_01.jpg)
