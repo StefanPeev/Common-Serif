@@ -9,6 +9,7 @@
 [![Downloads](https://img.shields.io/github/downloads/StefanPeev/Common-Serif/total)](https://github.com/StefanPeev/Common-Serif/releases)
 ![Styles](https://shields.io)
 ![Glyph Count](https://shields.io)
+![GitHub Sponsors](https://shields.io)
 ![Sample Image](/images/CommonSerif_950x475_01.jpg)
 
 Common Serif
