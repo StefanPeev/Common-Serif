@@ -7,7 +7,8 @@
 [![Glyph Set Checks](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/StefanPeev/Common-Serif/main/badges/GlyphSetChecks.json)](https://stefanpeev.github.io/Common-Serif/badges/report.html)
 [![Latest Release](https://img.shields.io/github/v/release/StefanPeev/Common-Serif)](https://github.com/StefanPeev/Common-Serif/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/StefanPeev/Common-Serif/total)](https://github.com/StefanPeev/Common-Serif/releases)
-
+![Styles](https://shields.io)
+![Glyph Count](https://shields.io)
 ![Sample Image](/images/CommonSerif_950x475_01.jpg)
 
 Common Serif
