@@ -10,7 +10,7 @@
 ![Styles](https://shields.io/endpoint?url=https://githubusercontent.com)
 ![Glyph Count](https://shields.io/endpoint?url=https://githubusercontent.com)
 ![GitHub Sponsors](https://shields.io/github/sponsors/StefanPeev)
-[![Live Specimen](https://shields.io)](https://github.io)
+[![Live Specimen](https://shields.io)](https://stefanpeev.github.io/Common-Serif/)
 ![Sample Image](/images/CommonSerif_950x475_01.jpg)
 
 Common Serif
